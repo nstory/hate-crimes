@@ -195,9 +195,9 @@ Gathering the incident reports is a work in progress. This table tracks our prog
 
 | Status | Incidents |
 | :--- | ---: |
-| Received | 75 |
+| Received | 78 |
 | Denied | 20 |
-| In Progress | 332 |
+| In Progress | 329 |
 | **Total** | **427** |
 
 <!-- /progress -->

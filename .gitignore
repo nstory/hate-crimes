@@ -2,3 +2,4 @@
 !/input/summaries/
 !/input/ma-*.csv
 /output
+.DS_Store
