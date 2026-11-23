@@ -19,7 +19,7 @@ month_ddocname,agency_pub_agency_name,incident_date,incident_offense_count,incid
 2025_01_MA0093300_25002839_INC,Newton,2025-01-23,1,Destruction/Damage/Vandalism of Property,Anti-Black or African American,1,Not Applicable,Received,"Someone wrote ""Nigger IZA"" in permanent black marker and drew a penis on a plastic shed on the grounds of Williams Elementary School."
 2025_01_MA0095700_250043_INC,Brandeis University,2025-01-23,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,,
 2025_01_MA0130100_252006971_INC,Boston,2025-01-26,1,Intimidation,Anti-Black or African American,1,Victim Refused to Cooperate,,
-2025_01_MA0091300_0928718_INC,Chelmsford,2025-01-27,2,Simple Assault | Destruction/Damage/Vandalism of Property,Anti-Asian | Anti-Asian,1,Not Applicable,,
+2025_01_MA0091300_0928718_INC,Chelmsford,2025-01-27,2,Simple Assault | Destruction/Damage/Vandalism of Property,Anti-Asian | Anti-Asian,1,Not Applicable,Denied,
 2025_01_MA0096400_25-58-OF_INC,Tufts University:,2025-01-27,2,Extortion/Blackmail | All Other Larceny,Anti-Gay (Male) | Anti-Gay (Male),1,Not Applicable,,
 2025_01_MA0061000_25-98-OF_INC,Greenfield,2025-01-30,1,Destruction/Damage/Vandalism of Property,Anti-Jewish; Anti-Other Race/Ethnicity/Ancestry,1,Not Applicable,Received,A swastika was drawn in a toothpaste-like paste on a window of the Clinical & Support Options office.
 2025_01_MA0072200_25-107-OF_INC,Westfield,2025-01-31,1,All Other Larceny,"Anti-Lesbian, Gay, Bisexual, or Transgender (Mixed Group)",1,Not Applicable,,
@@ -64,7 +64,7 @@ month_ddocname,agency_pub_agency_name,incident_date,incident_offense_count,incid
 2025_03_MA0052900_25-55-AR_INC,Salisbury,2025-03-14,1,Aggravated Assault,Anti-Black or African American,1,Not Applicable,,
 2025_03_MA0094200_25-187-OF_INC,Sudbury,2025-03-14,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,Received,"A small swastika drawn in pencil, with an ""X"" over it, was found on a stairwell wall at Curtis Middle School, where the n-word had also recently been found written in pencil in the 8th-grade boys' bathroom."
 2025_03_MA0052800_2500007915_INC,Salem,2025-03-15,1,Destruction/Damage/Vandalism of Property,Anti-Gay (Male),1,Not Applicable,Received,"""Gay bench faggats"" was spray-painted on the concrete in front of benches along the bike path behind Broadway, along with drawings of penises and the word ""cum."""
-2025_03_MA0091300_0933695_INC,Chelmsford,2025-03-18,1,Simple Assault,Anti-Black or African American,1,Not Applicable,,
+2025_03_MA0091300_0933695_INC,Chelmsford,2025-03-18,1,Simple Assault,Anti-Black or African American,1,Not Applicable,Denied,
 2025_03_MA0130100_252022238_INC,Boston,2025-03-18,1,Intimidation,Anti-Gay (Male),1,Not Applicable,,
 2025_03_MA0093900_25015014_INC,Somerville,2025-03-19,1,Aggravated Assault,Anti-Black or African American,1,Not Applicable,,
 2025_03_MA0130100_252022074_INC,Boston,2025-03-19,1,Aggravated Assault,Anti-Gender Non-Conforming,1,Not Applicable,,
@@ -114,7 +114,7 @@ month_ddocname,agency_pub_agency_name,incident_date,incident_offense_count,incid
 2025_04_MA0091100_25003721_INC,Cambridge,2025-04-30,1,Intimidation,Anti-Islamic (Muslim),1,Not Applicable,,
 2025_05_MA0095700_250305_INC,Brandeis University,2025-05-01,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,,
 2025_05_MA0095700_250306_INC,Brandeis University,2025-05-01,1,Simple Assault,Anti-Jewish,1,Not Applicable,,
-2025_05_MA0091300_0938270_INC,Chelmsford,2025-05-02,1,Simple Assault,Anti-Asian,2,Not Applicable,,
+2025_05_MA0091300_0938270_INC,Chelmsford,2025-05-02,1,Simple Assault,Anti-Asian,2,Not Applicable,Denied,
 2025_05_MA0092600_20250006471A_INC,Lowell,2025-05-02,1,Simple Assault,"Anti-Lesbian, Gay, Bisexual, or Transgender (Mixed Group); Anti-Transgender",2,Not Applicable,,
 2025_05_MA0112000_25023467_INC,Quincy,2025-05-02,1,Intimidation,Anti-Islamic (Muslim),1,Not Applicable,,
 2025_05_MA0130100_252034564_INC,Boston,2025-05-02,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,,
@@ -202,7 +202,7 @@ month_ddocname,agency_pub_agency_name,incident_date,incident_offense_count,incid
 2025_06_MA0093000_25012177_INC,Medford,2025-06-29,1,Destruction/Damage/Vandalism of Property,Anti-Protestant,1,Not Applicable,,
 2025_06_MA0130100_252052364_INC,Boston,2025-06-29,1,Intimidation,Anti-Black or African American,1,Victim Refused to Cooperate,,
 2025_06_MA0011100_25-266-OF_INC,Provincetown,2025-06-30,1,Aggravated Assault,Anti-Gay (Male),1,Not Applicable,Received,"A man reported that, while he was walking home near Bradford and Howland Streets, three people got out of a car, pushed him to the ground, and repeatedly punched and kicked him while calling him a ""faggot."""
-2025_06_MA0091300_0944793_INC,Chelmsford,2025-06-30,1,Intimidation,Anti-Arab,1,Not Applicable,,
+2025_06_MA0091300_0944793_INC,Chelmsford,2025-06-30,1,Intimidation,Anti-Arab,1,Not Applicable,Denied,
 2025_06_MA0130100_252052869_INC,Boston,2025-06-30,1,Aggravated Assault,Anti-Black or African American,2,Not Applicable,,
 2025_07_MA0072100_25-15267_INC,West Springfield,2025-07-01,1,Destruction/Damage/Vandalism of Property,Anti-Black or African American,2,Not Applicable,,
 2025_07_MA0090700_25011319_INC,Belmont,2025-07-02,1,All Other Larceny,Anti-Black or African American,1,Not Applicable,Received,"A resident's ""Black Lives Matter"" lawn sign was stolen."
@@ -222,7 +222,7 @@ month_ddocname,agency_pub_agency_name,incident_date,incident_offense_count,incid
 2025_07_MA0130100_252056972_INC,Boston,2025-07-14,1,Intimidation,Anti-Lesbian (Female),1,Not Applicable,,
 2025_07_MA0093900_25041319_INC,Somerville,2025-07-15,1,Simple Assault,Anti-White,1,Not Applicable,,
 2025_07_MA0110400_20250004041A_INC,Brookline,2025-07-15,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,,
-2025_07_MA0091300_0946558_INC,Chelmsford,2025-07-16,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,,
+2025_07_MA0091300_0946558_INC,Chelmsford,2025-07-16,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,Received,"The phrases ""NHH YE"", which police took as a reference to Kanye West's song ""Heil Hitler,"" and ""-2 AGARTH"" were spray-painted on the rear fence of a business, and a drawing of male genitalia with ""HA"" was spray-painted on its side door, which had recently been repainted to cover an earlier similar drawing."
 2025_07_MA013BA00_2025-2962_INC,Massachusetts Bay Transportation Authority:,2025-07-16,1,Simple Assault,Anti-Gay (Male),1,Not Applicable,,
 2025_07_MA0130100_252058395_INC,Boston,2025-07-18,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,,
 2025_07_MA0091100_25006568_INC,Cambridge,2025-07-20,1,Aggravated Assault,Anti-Black or African American,1,Not Applicable,,
