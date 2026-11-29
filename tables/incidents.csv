@@ -115,7 +115,7 @@ month_ddocname,agency_pub_agency_name,incident_date,incident_offense_count,incid
 2025_05_MA0095700_250305_INC,Brandeis University,2025-05-01,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,,
 2025_05_MA0095700_250306_INC,Brandeis University,2025-05-01,1,Simple Assault,Anti-Jewish,1,Not Applicable,,
 2025_05_MA0091300_0938270_INC,Chelmsford,2025-05-02,1,Simple Assault,Anti-Asian,2,Not Applicable,Denied,
-2025_05_MA0092600_20250006471A_INC,Lowell,2025-05-02,1,Simple Assault,"Anti-Lesbian, Gay, Bisexual, or Transgender (Mixed Group); Anti-Transgender",2,Not Applicable,,
+2025_05_MA0092600_20250006471A_INC,Lowell,2025-05-02,1,Simple Assault,"Anti-Lesbian, Gay, Bisexual, or Transgender (Mixed Group); Anti-Transgender",2,Not Applicable,Denied,
 2025_05_MA0112000_25023467_INC,Quincy,2025-05-02,1,Intimidation,Anti-Islamic (Muslim),1,Not Applicable,,
 2025_05_MA0130100_252034564_INC,Boston,2025-05-02,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,,
 2025_05_MA0130100_252035360_INC,Boston,2025-05-04,1,Aggravated Assault,Anti-Black or African American,1,Not Applicable,,
@@ -198,7 +198,7 @@ month_ddocname,agency_pub_agency_name,incident_date,incident_offense_count,incid
 2025_06_MA0112100_0668372_INC,Randolph,2025-06-26,1,Intimidation,Anti-Islamic (Muslim),1,Not Applicable,,
 2025_06_MA0130100_252051643_INC,Boston,2025-06-26,1,Aggravated Assault,Anti-Gay (Male),1,Not Applicable,,
 2025_06_MA0130100_252052031_INC,Boston,2025-06-27,2,Simple Assault | Intimidation,- | Anti-Gay (Male),2,Not Applicable,,
-2025_06_MA0092600_20250009533A_INC,Lowell,2025-06-28,1,Destruction/Damage/Vandalism of Property,"Anti-Lesbian, Gay, Bisexual, or Transgender (Mixed Group)",1,Not Applicable,,
+2025_06_MA0092600_20250009533A_INC,Lowell,2025-06-28,1,Destruction/Damage/Vandalism of Property,"Anti-Lesbian, Gay, Bisexual, or Transgender (Mixed Group)",1,Not Applicable,Received,The owner of the Old Court on Central Street reported that someone bent and damaged a Pride flag installed at the business's front entrance.
 2025_06_MA0093000_25012177_INC,Medford,2025-06-29,1,Destruction/Damage/Vandalism of Property,Anti-Protestant,1,Not Applicable,,
 2025_06_MA0130100_252052364_INC,Boston,2025-06-29,1,Intimidation,Anti-Black or African American,1,Victim Refused to Cooperate,,
 2025_06_MA0011100_25-266-OF_INC,Provincetown,2025-06-30,1,Aggravated Assault,Anti-Gay (Male),1,Not Applicable,Received,"A man reported that, while he was walking home near Bradford and Howland Streets, three people got out of a car, pushed him to the ground, and repeatedly punched and kicked him while calling him a ""faggot."""
@@ -284,7 +284,7 @@ month_ddocname,agency_pub_agency_name,incident_date,incident_offense_count,incid
 2025_09_MA0051300_25004835_INC,Lawrence,2025-09-04,1,Destruction/Damage/Vandalism of Property,Anti-Transgender,1,Not Applicable,,
 2025_09_MA0091100_25008273_INC,Cambridge,2025-09-04,1,Destruction/Damage/Vandalism of Property,Anti-Black or African American,1,Not Applicable,,
 2025_09_MA0130100_252073543_INC,Boston,2025-09-04,1,Aggravated Assault,Anti-White,1,Not Applicable,,
-2025_09_MA0092600_20250013320A_INC,Lowell,2025-09-05,1,Aggravated Assault,Anti-Hispanic or Latino,1,Not Applicable,,
+2025_09_MA0092600_20250013320A_INC,Lowell,2025-09-05,1,Aggravated Assault,Anti-Hispanic or Latino,1,Not Applicable,Denied,
 2025_09_MA0093300_25034165_INC,Newton,2025-09-05,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,Received,A swastika was drawn on a utility box in an alley off Union Street in Newton Centre.
 2025_09_MA0122400_25-19045_INC,Scituate,2025-09-05,1,Destruction/Damage/Vandalism of Property,Anti-Gay (Male); Anti-Hindu,1,Not Applicable,,
 2025_09_MA0130100_252074136_INC,Boston,2025-09-06,1,Simple Assault,Anti-Black or African American,2,Not Applicable,,
@@ -332,7 +332,7 @@ month_ddocname,agency_pub_agency_name,incident_date,incident_offense_count,incid
 2025_10_MA0130100_252084090_INC,Boston,2025-10-05,1,Simple Assault,Anti-Black or African American,1,Not Applicable,,
 2025_10_MA0130100_252084587_INC,Boston,2025-10-07,1,Simple Assault,Anti-Hispanic or Latino,1,Not Applicable,,
 2025_10_MA0051700_25-1579-OF_INC,Marblehead,2025-10-08,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,,
-2025_10_MA0092600_20250015305A_INC,Lowell,2025-10-08,1,Aggravated Assault,Anti-Islamic (Muslim),1,Not Applicable,,
+2025_10_MA0092600_20250015305A_INC,Lowell,2025-10-08,1,Aggravated Assault,Anti-Islamic (Muslim),1,Not Applicable,Denied,
 2025_10_MA0093200_25-1428-OF_INC,Natick,2025-10-08,2,Burglary/Breaking & Entering | Destruction/Damage/Vandalism of Property,Anti-Black or African American; Anti-Jewish | Anti-Black or African American; Anti-Jewish,1,Not Applicable,Received,"Someone broke into a contractor's office trailer on Mechanic Street and covered its walls and ceiling with pro-Nazi, anti-Black and anti-gay graffiti."
 2025_10_MA0051400_25067087_INC,Lynn,2025-10-09,1,Intimidation,Anti-Jewish,1,Not Applicable,Received,"A Jewish mail carrier at the Willow Street post office reported that a co-worker told him the Holocaust never happened, then made repeated remarks within his earshot such as ""I have 88 letters to deliver today"" and a description of children sent by train to a camp."
 2025_10_MA0080100_25-607-OF_INC,Amherst,2025-10-09,1,Simple Assault,Anti-Islamic (Muslim),2,Not Applicable,,
@@ -386,7 +386,7 @@ month_ddocname,agency_pub_agency_name,incident_date,incident_offense_count,incid
 2025_11_MA0053600_2500017361_INC,Salem State University,2025-11-20,1,Destruction/Damage/Vandalism of Property,Anti-Black or African American,1,Not Applicable,Received,"Someone wrote ""NIGGERS LOL"" in red on a wall in a fourth-floor stairwell of Peabody Hall at Salem State University."
 2025_11_MA0091100_25011061_INC,Cambridge,2025-11-24,2,Arson | Destruction/Damage/Vandalism of Property,- | Anti-Black or African American,1,Not Applicable,,
 2025_11_MA0111300_202500013757_INC,Medway,2025-11-24,1,Destruction/Damage/Vandalism of Property,Anti-Black or African American,1,Not Applicable,Received,"The word ""nigger"" was written small in pencil on a wall of the 7th-grade boys' bathroom at Medway Middle School."
-2025_11_MA0092600_20250017975A_INC,Lowell,2025-11-25,1,Intimidation,"Anti-Lesbian, Gay, Bisexual, or Transgender (Mixed Group)",1,Not Applicable,,
+2025_11_MA0092600_20250017975A_INC,Lowell,2025-11-25,1,Intimidation,"Anti-Lesbian, Gay, Bisexual, or Transgender (Mixed Group)",1,Not Applicable,Denied,
 2025_11_MA0094200_25-785-OF_INC,Sudbury,2025-11-25,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,Received,"A man was recorded on a home security camera kicking and breaking a resident's ""United Against Antisemitism"" lawn sign, at a home where a pro-Israel sign had been damaged the year before."
 2025_11_MA0071000_IN-25-10814_INC,Holyoke,2025-11-26,1,Intimidation,Anti-Transgender,1,Not Applicable,,
 2025_11_MA0130100_252100385_INC,Boston,2025-11-26,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,,
@@ -399,7 +399,7 @@ month_ddocname,agency_pub_agency_name,incident_date,incident_offense_count,incid
 2025_12_MA0130100_252102694_INC,Boston,2025-12-04,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,,
 2025_12_MA0052300_25-793-OF_INC,Newburyport,2025-12-07,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,,
 2025_12_MA0091100_25011450_INC,Cambridge,2025-12-08,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,,
-2025_12_MA0092600_20250018746A_INC,Lowell,2025-12-09,1,Simple Assault,Anti-Asian,1,Not Applicable,,
+2025_12_MA0092600_20250018746A_INC,Lowell,2025-12-09,1,Simple Assault,Anti-Asian,1,Not Applicable,Denied,
 2025_12_MA0111300_202500014463_INC,Medway,2025-12-09,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,Received,A swastika was drawn on the back wall of the 8th-grade boys' bathroom at Medway Middle School.
 2025_12_MA0130100_252104197_INC,Boston,2025-12-09,1,Destruction/Damage/Vandalism of Property,Anti-Jewish; Anti-Gay (Male),1,Not Applicable,,
 2025_12_MA0110400_20250006986A_INC,Brookline,2025-12-11,1,Aggravated Assault,Anti-Black or African American,1,Not Applicable,,
