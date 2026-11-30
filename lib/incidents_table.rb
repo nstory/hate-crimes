@@ -1,6 +1,6 @@
 #!/usr/bin/env ruby
-# Builds one row per incident from input/ma-2025.csv (which has one row per
-# offense), joined with the reports and summaries:
+# Builds one row per incident from input/ma-YEAR.csv (which has one row per
+# offense), joined with the reports and summaries in input/{reports,summaries}/YEAR/:
 #
 #   request_status  Received (report PDF), Denied (withheld .txt), or blank
 #   summary         the one-sentence summary for received reports, else blank
@@ -21,14 +21,15 @@ COLUMNS = %w[
   incident_exceptional_clearance
 ].freeze
 
+YEAR = 2025
 OUT = "tables/incidents.csv"
 
-offenses = CSV.read("input/ma-2025.csv", headers: true)
+offenses = CSV.read("input/ma-#{YEAR}.csv", headers: true)
 incidents = offenses.group_by { |row| row["month_ddocname"] }
 
 # month_ddocname => { "pdf" => path, "txt" => path }
 reports = Hash.new { |h, k| h[k] = {} }
-Dir["input/reports/*/*.{pdf,txt}"].each do |path|
+Dir["input/reports/#{YEAR}/*/*.{pdf,txt}"].each do |path|
   reports[File.basename(path, ".*")][File.extname(path).delete(".")] = path
 end
 

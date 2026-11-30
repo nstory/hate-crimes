@@ -5,7 +5,7 @@ summarize-reports:
 .PHONY: incidents-table
 incidents-table: tables/incidents.csv
 
-tables/incidents.csv: lib/incidents_table.rb input/ma-2025.csv $(wildcard input/reports/*/*) $(wildcard input/summaries/*/*)
+tables/incidents.csv: lib/incidents_table.rb input/ma-2025.csv $(wildcard input/reports/2025/*/*) $(wildcard input/summaries/2025/*/*)
 	ruby lib/incidents_table.rb
 
 tables/progress.csv: lib/progress_table.rb tables/incidents.csv

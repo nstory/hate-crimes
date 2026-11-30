@@ -1,14 +1,14 @@
 ---
 name: summarize-report
-description: Write a one-sentence summary of each incident report PDF in input/reports/<agency>/ to input/summaries/<agency>/<name>.txt. Use when the user runs /summarize-report <pdf>... or asks to summarize incident reports.
+description: Write a one-sentence summary of each incident report PDF in input/reports/<year>/<agency>/ to input/summaries/<year>/<agency>/<name>.txt. Use when the user runs /summarize-report <pdf>... or asks to summarize incident reports.
 argument-hint: <report pdf> [<report pdf>...]
 ---
 
 # Summarize incident reports
 
-Arguments: `$ARGUMENTS`, one or more paths to report PDFs, such as `input/reports/salem/2025_08_MA0052800_2500026863_INC.pdf`. All paths are relative to the repo root. If no arguments are given, ask which reports to summarize and stop.
+Arguments: `$ARGUMENTS`, one or more paths to report PDFs, such as `input/reports/2025/salem/2025_08_MA0052800_2500026863_INC.pdf`. All paths are relative to the repo root. If no arguments are given, ask which reports to summarize and stop.
 
-For each PDF, `input/reports/<agency>/<name>.pdf`, write the summary to `input/summaries/<agency>/<name>.txt`, creating the directory if needed. Overwrite any existing summary.
+For each PDF, `input/reports/<year>/<agency>/<name>.pdf`, write the summary to `input/summaries/<year>/<agency>/<name>.txt`, creating the directory if needed. Overwrite any existing summary.
 
 ## Reading the report
 

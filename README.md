@@ -210,7 +210,7 @@ Almost all of the code in this repo was written by [Claude Code](https://claude.
 - AI is not for writing English that's read by humans
 
 ### Procedure
-Download the response provided by the law enforcement agency (LEA) to `input/responses/<lea name>/`. Then run claude `"/extract-reports <lea name>"`. It will create the corresponding `input/reports/<lea name>/` directory with one file per incident report.
+Download the response provided by the law enforcement agency (LEA) to `input/responses/<year>/<lea name>/`. Then run claude `"/extract-reports input/responses/<year>/<lea name>"`. It will create the corresponding `input/reports/<year>/<lea name>/` directory with one file per incident report.
 
 Run `make summarize-reports` to have claude make report summaries
 
@@ -218,8 +218,8 @@ Run `make readme` to refresh the tables in this README and all the CSVs.
 
 ### File Paths
 ```
-input/responses/xxx # response from LEA xxx
-input/reports/xxx/yyy.pdf # incident yyy from LEA xxx
-input/reports/xxx/yyy.txt # reason incident yyy was withheld
-input/summaries/xxx/yyy.txt # one sentence summary of yyy.pdf
+input/responses/nnnn/xxx # response from LEA xxx for year nnnn
+input/reports/nnnn/xxx/yyy.pdf # incident yyy from LEA xxx
+input/reports/nnnn/xxx/yyy.txt # reason incident yyy was withheld
+input/summaries/nnnn/xxx/yyy.txt # one sentence summary of yyy.pdf
 ```
