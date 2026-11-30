@@ -9,7 +9,7 @@ month_ddocname,agency_pub_agency_name,incident_date,incident_offense_count,incid
 2024_01_MA0091100_24000701_INC,Cambridge,2024-01-26,1,Intimidation,Anti-Jewish,1,Not Applicable,,,
 2024_01_MA0095700_240064_INC,Brandeis University,2024-01-26,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,,,
 2024_02_MA0050500_24002861_INC,Danvers,2024-02-13,1,Destruction/Damage/Vandalism of Property,Anti-Black or African American; Anti-Jewish,1,Not Applicable,,,
-2024_02_MA0071700_24-50-OF_INC,Southwick,2024-02-16,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,,,
+2024_02_MA0071700_24-50-OF_INC,Southwick,2024-02-16,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,Received,A swastika was drawn in permanent marker on a wall of the boys' restroom in the science hallway at Southwick Regional High School.,https://drive.google.com/file/d/1luk0en6iEHzh4dRZKjp2d7xwA1sYu2K0/view
 2024_02_MA0020900_24-49-OF_INC,Great Barrington,2024-02-23,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,,,
 2024_02_MA0091100_24001566_INC,Cambridge,2024-02-26,1,Intimidation,Anti-Jewish,1,Not Applicable,,,
 2024_02_MA0130100_242015786_INC,Boston,2024-02-26,1,Intimidation,Anti-Jewish,1,Not Applicable,,,
@@ -46,7 +46,7 @@ month_ddocname,agency_pub_agency_name,incident_date,incident_offense_count,incid
 2024_04_MA0130100_242029441_INC,Boston,2024-04-12,1,Destruction/Damage/Vandalism of Property,Anti-Black or African American; Anti-Jewish,1,Not Applicable,,,
 2024_04_MA0093200_24-535-OF_INC,Natick,2024-04-16,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,,,
 2024_04_MA0011100_24-95-OF_INC,Provincetown,2024-04-25,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,,,
-2024_04_MA0090200_24009199_INC,Arlington,2024-04-26,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,,,
+2024_04_MA0090200_24009199_INC,Arlington,2024-04-26,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,Received,A swastika was drawn in pink marker on the hood of a car parked in the lower parking garage of a residential building on Watermill Place.,https://drive.google.com/file/d/1fRdiL4afCVxs4_bHF5-36Rt4jX9rTJEw/view
 2024_04_MA0144800_24-224-AR_INC,Sturbridge,2024-04-29,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,,,
 2024_04_MA0093300_24013653_INC,Newton,2024-04-30,1,Aggravated Assault,Anti-Jewish,1,Not Applicable,,,
 2024_05_MA0142300_24-186-OF_INC,Lancaster,2024-05-03,2,All Other Larceny | Destruction/Damage/Vandalism of Property,Anti-Jewish | Anti-Jewish,1,Not Applicable,,,
@@ -60,7 +60,7 @@ month_ddocname,agency_pub_agency_name,incident_date,incident_offense_count,incid
 2024_05_MA0121000_24-607-OF_INC,Hingham,2024-05-22,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,Received,A swastika was spray-painted in red on a coastal rock in the Bouve Beach Conservation Area.,https://drive.google.com/file/d/14CmEzw4C80W6XuzzS8V4KxZN7oEJKqZP/view
 2024_05_MA0091100_24004262_INC,Cambridge,2024-05-23,1,Intimidation,Anti-Jewish; Anti-Transgender,1,Not Applicable,,,
 2024_05_MA0093300_24016684_INC,Newton,2024-05-25,1,All Other Larceny,Anti-Jewish,1,Not Applicable,,,
-2024_05_MA0061000_24-626-OF_INC,Greenfield,2024-05-28,1,Aggravated Assault,Anti-Jewish,1,Not Applicable,,,
+2024_05_MA0061000_24-626-OF_INC,Greenfield,2024-05-28,1,Aggravated Assault,Anti-Jewish,1,Not Applicable,Denied,,
 2024_05_MA0051700_24-26-AR_INC,Marblehead,2024-05-31,2,Aggravated Assault | Destruction/Damage/Vandalism of Property,- | Anti-Jewish,2,Not Applicable,,,
 2024_05_MA0091100_24004551_INC,Cambridge,2024-05-31,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,,,
 2024_05_MA0093300_24017379_INC,Newton,2024-05-31,1,All Other Larceny,Anti-Jewish,1,Not Applicable,,,
@@ -92,7 +92,7 @@ month_ddocname,agency_pub_agency_name,incident_date,incident_offense_count,incid
 2024_07_MA0091100_24006346_INC,Cambridge,2024-07-22,1,Intimidation,Anti-Jewish,1,Not Applicable,,,
 2024_07_MA0093300_24024507_INC,Newton,2024-07-24,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,,,
 2024_07_MA0130100_242063014_INC,Boston,2024-07-27,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,,,
-2024_08_MA0051100_24035705_INC,Haverhill,2024-08-05,1,Destruction/Damage/Vandalism of Property,Anti-Black or African American; Anti-Jewish,3,Not Applicable,,,
+2024_08_MA0051100_24035705_INC,Haverhill,2024-08-05,1,Destruction/Damage/Vandalism of Property,Anti-Black or African American; Anti-Jewish,3,Not Applicable,Received,"Someone spray-painted ""Nigger"" on the white fence of a South Elm Street business and covered a neighbor's work van with ""Nigger,"" ""KKK,"" swastikas and a drawing of a penis.",https://drive.google.com/file/d/1A1-P_hPekXeicTC8iZSgyvgDmv107VE2/view
 2024_08_MA0091800_24-005225_INC,Framingham,2024-08-07,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,Received,"A ""We Stand With Israel"" sign at a home on Beacon Street had an ""X"" spray-painted across it.",https://drive.google.com/file/d/1a24921vVZfZVZy_-nBhhe-A2KiJ-o1x0/view
 2024_08_MA0091100_24006945_INC,Cambridge,2024-08-08,1,Intimidation,Anti-Jewish,2,Not Applicable,,,
 2024_08_MA0130100_242069003_INC,Boston,2024-08-14,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,,,
@@ -139,5 +139,5 @@ month_ddocname,agency_pub_agency_name,incident_date,incident_offense_count,incid
 2024_11_MA0091400_24-32893-OF_INC,Concord,2024-11-30,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,,,
 2024_12_MA0095700_240760_INC,Brandeis University,2024-12-10,1,Theft From Building,Anti-Jewish,1,Not Applicable,,,
 2024_12_MA0091100_24011480_INC,Cambridge,2024-12-16,1,Simple Assault,Anti-Jewish,1,Not Applicable,,,
-2024_12_MA0051100_24062484_INC,Haverhill,2024-12-30,2,Simple Assault | Intimidation,Anti-Jewish | Anti-Jewish,1,Not Applicable,,,
+2024_12_MA0051100_24062484_INC,Haverhill,2024-12-30,2,Simple Assault | Intimidation,Anti-Jewish | Anti-Jewish,1,Not Applicable,Received,"A woman with flags supporting Israel in her front yard reported that a passerby yelled antisemitic remarks at her, called her a terrorist and a ""genocide supporter,"" then slapped the phone from her hand and hit her on the shoulder when she tried to record her.",https://drive.google.com/file/d/1vsnalB-4imMUHJHwfUyBqQuhEjCSuTJE/view
 2024_12_MA0130100_242109695_INC,Boston,2024-12-30,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,,,
