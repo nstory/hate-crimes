@@ -23,7 +23,7 @@ They live in `.claude/skills/extract-reports/scripts/`. Run each with `uv run -q
 
 | script | purpose |
 |---|---|
-| `incidents.py <year> <agency>` | the agency's rows in `input/ma-<year>.csv`: `month_ddocname`, date, offense, bias. Matches on agency name; pass a different spelling if no match. |
+| `incidents.py [--bias TEXT] <year> <agency>` | the agency's rows in `input/ma-<year>.csv`: `month_ddocname`, date, offense, bias. Matches on agency name; pass a different spelling if no match. `--bias` keeps only incidents with a matching bias (see Year-specific scope). |
 | `unpack_eml.py <file.eml> <outdir>` | prints headers and body text (HTML converted to text) and saves attachments into `outdir` |
 | `pdftext.py [--full] <pdf>...` | page count plus the text of each page (first 800 chars unless `--full`). Flags encrypted PDFs and pages with no text layer. |
 | `render.py <pdf> <outdir> [pages]` | renders pages to PNG so you can Read them as images (for scans or no-text pages). Needs `--with pymupdf`. |
@@ -31,9 +31,20 @@ They live in `.claude/skills/extract-reports/scripts/`. Run each with `uv run -q
 
 Work in a scratch directory (the session scratchpad if one is listed, otherwise `mktemp -d`), with one subfolder per source file.
 
+## Year-specific scope
+
+For some years we requested only some of the incidents. Treat incidents outside the scope as if they weren't in the CSV: don't list them in the final table, and don't flag them as missing. If the agency released a report for an out-of-scope incident anyway, extract it as usual and mention it.
+
+| year | requested | incidents.py flag |
+|---|---|---|
+| 2024 | anti-Jewish incidents only | `--bias Jewish` |
+| other | all incidents | none |
+
+Keep this in sync with `SCOPE` in `lib/incidents_table.rb`.
+
 ## Procedure
 
-1. **Look up the expected incidents.** Run `incidents.py`. It matches on substrings, so `salem` also returns Salem State University. Keep only the rows for the agency this directory belongs to; the ORI inside `month_ddocname` tells them apart. The incident number embedded in `month_ddocname` (e.g. `2025_07_MA0051100_25039688_INC` → `25039688`) is the agency's own case number, which is what's printed on the reports.
+1. **Look up the expected incidents.** Run `incidents.py`, with the flag for the year's scope. It matches on substrings, so `salem` also returns Salem State University. Keep only the rows for the agency this directory belongs to; the ORI inside `month_ddocname` tells them apart. The incident number embedded in `month_ddocname` (e.g. `2025_07_MA0051100_25039688_INC` → `25039688`) is the agency's own case number, which is what's printed on the reports.
 
 2. **Check for update mode.** If `input/reports/<year>/<agency>/` already exists, list what's there and note the modification times of both directories. The user has probably added new material. Process every source file, giving the files newer than the newest file in `input/reports/<year>/<agency>/` the most attention, and reconcile with what's already there:
    - An incident with no file yet: add it.

@@ -5,7 +5,9 @@
 #   request_status  Received (report PDF), Denied (withheld .txt), or blank
 #   summary         the one-sentence summary for received reports, else blank
 #
-# Writes tables/incidents.csv.
+# Only incidents we requested reports for are included (see SCOPE).
+#
+#   ruby lib/incidents_table.rb YEAR   # writes tables/incidents-YEAR.csv
 
 require "csv"
 require "fileutils"
@@ -21,11 +23,22 @@ COLUMNS = %w[
   incident_exceptional_clearance
 ].freeze
 
-YEAR = 2025
-OUT = "tables/incidents.csv"
+# Years where we requested only some incidents: an incident is in scope if
+# any of its offenses' incident_offense_biases matches. Other years: all.
+# Keep in sync with "Year-specific scope" in .claude/skills/extract-reports/SKILL.md.
+SCOPE = {
+  2024 => /Anti-Jewish/,
+}.freeze
+
+abort "usage: ruby lib/incidents_table.rb YEAR" unless ARGV.size == 1 && ARGV[0].match?(/\A\d{4}\z/)
+YEAR = Integer(ARGV[0])
+OUT = "tables/incidents-#{YEAR}.csv"
 
 offenses = CSV.read("input/ma-#{YEAR}.csv", headers: true)
 incidents = offenses.group_by { |row| row["month_ddocname"] }
+if (bias = SCOPE[YEAR])
+  incidents.select! { |_, rows| rows.any? { |row| row["incident_offense_biases"].to_s.match?(bias) } }
+end
 
 # month_ddocname => { "pdf" => path, "txt" => path }
 reports = Hash.new { |h, k| h[k] = {} }
