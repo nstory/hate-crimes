@@ -16,7 +16,7 @@ summarize-reports:
 	ruby lib/summarize_reports.rb
 
 .PHONY: incidents-table
-incidents-table: tables/incidents-2025.csv tables/incidents-2024.csv
+incidents-table: tables/incidents-2025.csv tables/incidents-2024.csv tables/incidents-2025.md tables/incidents-2024.md
 
 # One explicit rule per year: $(wildcard) can't use the % from a pattern rule.
 tables/incidents-2025.csv: lib/incidents_table.rb input/ma-2025.csv $(wildcard input/reports/2025/*/*) $(wildcard input/summaries/2025/*/*) $(wildcard input/drive-links.csv)
@@ -24,6 +24,9 @@ tables/incidents-2025.csv: lib/incidents_table.rb input/ma-2025.csv $(wildcard i
 
 tables/incidents-2024.csv: lib/incidents_table.rb input/ma-2024.csv $(wildcard input/reports/2024/*/*) $(wildcard input/summaries/2024/*/*) $(wildcard input/drive-links.csv)
 	ruby $< 2024
+
+tables/incidents-%.md: lib/incidents_markdown.rb tables/incidents-%.csv
+	ruby $^ > $@
 
 tables/progress2025.csv: lib/progress_table.rb tables/incidents-2025.csv
 	ruby $^ > $@
@@ -35,7 +38,7 @@ tables/table%.csv: lib/table%.rb $(wildcard input/ma-*.csv)
 	mkdir -p tables
 	ruby $< > $@
 
-TABLES = tables/tablecount.csv tables/table1.csv tables/table2.csv tables/table3.csv tables/table18.csv tables/progress2025.csv tables/progress2024.csv
+TABLES = tables/incidents-2025.md tables/incidents-2024.md tables/tablecount.csv tables/table1.csv tables/table2.csv tables/table3.csv tables/table18.csv tables/progress2025.csv tables/progress2024.csv
 
 .PHONY: readme
 readme: $(TABLES)

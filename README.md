@@ -187,7 +187,7 @@ We filed public records requests with agencies across Massachusetts requesting t
 
 For privacy reasons, we are not publishing the incident reports themselves. Instead, we've generated a one-sentence summary of each incident using [Claude Opus 5.5](https://platform.claude.com/docs/en/models/opus-5-5/overview).
 
-[Download incidents-2025.csv](./tables/incidents-2025.csv) for all 2025 incidents with summaries.
+[Browse all 2025 incidents](./tables/incidents-2025.md) with summaries and links to the reports, or [download incidents-2025.csv](./tables/incidents-2025.csv).
 
 Gathering the incident reports is a work in progress. This table tracks our progress:
 
@@ -205,7 +205,7 @@ Gathering the incident reports is a work in progress. This table tracks our prog
 ### 2024 Incidents with Summaries
 For the 2024 incidents, we are only requesting the anti-semitic incidents in [ma-2024.csv](./input/ma-2024.csv).
 
-[Download incidents-2024.csv](./tables/incidents-2024.csv) for all 2024 anti-semitic incidents with summaries.
+[Browse all 2024 anti-semitic incidents](./tables/incidents-2024.md) with summaries and links to the reports, or [download incidents-2024.csv](./tables/incidents-2024.csv).
 
 Progress:
 <!-- progress2024 -->
