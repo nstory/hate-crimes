@@ -50,7 +50,7 @@ A swastika was drawn in pink marker on the hood of a car parked in the lower par
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-10-02 | Beverly | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-10-02 | Beverly | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Denied |
 
 ### `2024_01_MA0130100_242004476_INC`
 
@@ -786,11 +786,13 @@ A swastika was drawn in permanent marker on a wall of the boys' restroom in the 
 | --- | --- | --- | --- | --- | --- | --- |
 | 2024-04-29 | Sturbridge | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
 
-### `2024_01_MA0144900_24-29-OF_INC`
+### [`2024_01_MA0144900_24-29-OF_INC`](https://drive.google.com/file/d/11quInyJyja6Lkund5WRZGeRIBSfEVZaV/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-01-23 | Sutton | Intimidation \| Destruction/Damage/Vandalism of Property | Anti-Jewish \| Anti-Jewish | 1 | Not Applicable |  |
+| 2024-01-23 | Sutton | Intimidation \| Destruction/Damage/Vandalism of Property | Anti-Jewish \| Anti-Jewish | 1 | Not Applicable | Received |
+
+Starbucks employees reported that a customer yelled that Abraham Lincoln on a $5 bill "was a jew and so isn't your CEO" and that the Starbucks logo "means the star of David and money, and Jews love both of them," then defecated on the men's bathroom floor and flooded the toilet.
 
 ### `2024_06_MA0053100_24037729_INC`
 
