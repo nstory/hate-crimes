@@ -418,11 +418,13 @@ A woman with flags supporting Israel in her front yard reported that a passerby 
 
 A swastika was spray-painted in red on a coastal rock in the Bouve Beach Conservation Area.
 
-### `2024_05_MA0142300_24-186-OF_INC`
+### [`2024_05_MA0142300_24-186-OF_INC`](https://drive.google.com/file/d/1wYY63kqbMBjuUK_5nSva8SLYa__zM3d2/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-05-03 | Lancaster | All Other Larceny \| Destruction/Damage/Vandalism of Property | Anti-Jewish \| Anti-Jewish | 1 | Not Applicable |  |
+| 2024-05-03 | Lancaster | All Other Larceny \| Destruction/Damage/Vandalism of Property | Anti-Jewish \| Anti-Jewish | 1 | Not Applicable | Received |
+
+A resident reported that two "We Support Israel" lawn signs were stolen from his front lawn one after another, the second after it had been found knocked over.
 
 ### `2024_05_MA0051700_24-26-AR_INC`
 
