@@ -233,6 +233,8 @@ Run `make summarize-reports` to have claude make report summaries
 
 Run `make readme` to refresh the tables in this README and all the CSVs.
 
+Or, run `make all` to extract, summarize, and rebuild the table.
+
 ### File Paths
 ```
 input/responses/nnnn/xxx # response from LEA xxx for year nnnn
