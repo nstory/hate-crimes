@@ -1,3 +1,15 @@
+# Separate make invocations, in order: each step's $(wildcard ...) prerequisites
+# must be re-read after the previous step has created new reports/summaries.
+.PHONY: all
+all:
+	$(MAKE) extract-reports
+	$(MAKE) summarize-reports
+	$(MAKE) readme
+
+.PHONY: extract-reports
+extract-reports:
+	ruby lib/extract_reports.rb
+
 .PHONY: summarize-reports
 summarize-reports:
 	ruby lib/summarize_reports.rb
