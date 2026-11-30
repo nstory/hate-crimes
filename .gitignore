@@ -3,3 +3,4 @@
 !/input/ma-*.csv
 /output
 .DS_Store
+!/input/drive-links.csv
