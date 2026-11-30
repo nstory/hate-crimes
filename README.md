@@ -183,11 +183,11 @@ These files contain offenses with a bias motivation reported in Massachusetts. T
 | [ma-2025.csv](./input/ma-2025.csv) | 443 | 427 |
 
 ### 2025 Incidents with Summaries
-We filed public records requests with agencies across Massachusetts requesting the reports for the incidents in [ma-2025.csv](./input/ma-2025.csv).
+**[Browse all 2025 incidents with summaries](./tables/incidents-2025.md)** or [download as csv](./tables/incidents-2025.csv)
+
+We filed public records requests with agencies across Massachusetts requesting the reports for the incidents in 2025.
 
 For privacy reasons, we are not publishing the incident reports themselves. Instead, we've generated a one-sentence summary of each incident using [Claude Opus 5.5](https://platform.claude.com/docs/en/models/opus-5-5/overview).
-
-[Browse all 2025 incidents](./tables/incidents-2025.md) with summaries and links to the reports, or [download incidents-2025.csv](./tables/incidents-2025.csv).
 
 Gathering the incident reports is a work in progress. This table tracks our progress:
 
@@ -203,9 +203,9 @@ Gathering the incident reports is a work in progress. This table tracks our prog
 <!-- /progress2025 -->
 
 ### 2024 Incidents with Summaries
-For the 2024 incidents, we are only requesting the anti-semitic incidents in [ma-2024.csv](./input/ma-2024.csv).
+**[Browse all 2024 incidents with summaries](./tables/incidents-2024.md)** or [download as csv](./tables/incidents-2024.csv)
 
-[Browse all 2024 anti-semitic incidents](./tables/incidents-2024.md) with summaries and links to the reports, or [download incidents-2024.csv](./tables/incidents-2024.csv).
+For the 2024 incidents, we are only requesting the anti-semitic incidents.
 
 Progress:
 <!-- progress2024 -->
