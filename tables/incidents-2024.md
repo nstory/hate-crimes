@@ -22,11 +22,13 @@ A swastika was drawn in pink marker on the hood of a car parked in the lower par
 | --- | --- | --- | --- | --- | --- | --- |
 | 2024-01-25 | Attleboro | Intimidation | Anti-Jewish | 1 | Not Applicable |  |
 
-### `2024_06_MA0090500_24-404-OF_INC`
+### [`2024_06_MA0090500_24-404-OF_INC`](https://drive.google.com/file/d/1SEN4jL8UK9GKW5MwqZsliiZxi_Zqb1q4/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-06-23 | Ayer | Destruction/Damage/Vandalism of Property | Anti-Jewish; Anti-Other Christian | 1 | Not Applicable |  |
+| 2024-06-23 | Ayer | Destruction/Damage/Vandalism of Property | Anti-Jewish; Anti-Other Christian | 1 | Not Applicable | Received |
+
+A swastika with the word "sigma" and an arrow pointing to it was drawn in permanent marker in the men's restroom at Pirone Park, along with "666" and other graffiti.
 
 ### `2024_06_MA0090700_24010590_INC`
 
@@ -782,11 +784,13 @@ A resident reported that two "We Support Israel" lawn signs were stolen from his
 
 A swastika was drawn in permanent marker on a wall of the boys' restroom in the science hallway at Southwick Regional High School.
 
-### `2024_04_MA0144800_24-224-AR_INC`
+### [`2024_04_MA0144800_24-224-AR_INC`](https://drive.google.com/file/d/1DsxAo5dmWz1zqwDfOQDJ0u_HDW1ExK4j/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-04-29 | Sturbridge | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-04-29 | Sturbridge | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+A swastika was etched into the rubber flooring under the slides of the preschool and kindergarten playground at Burgess Elementary School.
 
 ### [`2024_01_MA0144900_24-29-OF_INC`](https://drive.google.com/file/d/11quInyJyja6Lkund5WRZGeRIBSfEVZaV/view)
 
