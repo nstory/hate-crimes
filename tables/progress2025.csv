@@ -1,5 +1,5 @@
-Status,Incidents
-Received,80
-Denied,29
-In Progress,318
-Total,427
+Status,All Incidents,Antisemitic Incidents
+Received,80,33
+Denied,29,3
+In Progress,318,69
+Total,427,105

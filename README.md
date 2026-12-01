@@ -193,12 +193,12 @@ Gathering the incident reports is a work in progress. This table tracks our prog
 
 <!-- progress2025 -->
 
-| Status | Incidents |
-| :--- | ---: |
-| Received | 80 |
-| Denied | 29 |
-| In Progress | 318 |
-| **Total** | **427** |
+| Status | All Incidents | Antisemitic Incidents |
+| :--- | ---: | ---: |
+| Received | 80 | 33 |
+| Denied | 29 | 3 |
+| In Progress | 318 | 69 |
+| **Total** | **427** | **105** |
 
 <!-- /progress2025 -->
 
@@ -210,12 +210,12 @@ For the 2024 incidents, we are only requesting the anti-semitic incidents.
 Progress:
 <!-- progress2024 -->
 
-| Status | Incidents |
-| :--- | ---: |
-| Received | 13 |
-| Denied | 2 |
-| In Progress | 127 |
-| **Total** | **142** |
+| Status | All Incidents | Antisemitic Incidents |
+| :--- | ---: | ---: |
+| Received | 13 | 13 |
+| Denied | 2 | 2 |
+| In Progress | 127 | 127 |
+| **Total** | **142** | **142** |
 
 <!-- /progress2024 -->
 
