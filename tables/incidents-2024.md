@@ -372,11 +372,13 @@ A swastika was spray-painted in black on the sidewalk on Grant Street near Howe 
 | --- | --- | --- | --- | --- | --- | --- |
 | 2024-05-28 | Greenfield | Aggravated Assault | Anti-Jewish | 1 | Not Applicable | Denied |
 
-### `2024_05_MA0080800_24-292-OF_INC`
+### [`2024_05_MA0080800_24-292-OF_INC`](https://drive.google.com/file/d/1rNifjdcoDfqA5lp1mOzy5ORqaA2fykgv/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-05-16 | Hadley | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-05-16 | Hadley | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+A man reported that, while his car was parked at Stables Restaurant, someone scribbled over the "I Stand With Israel" decal on its back window in permanent marker and wrote "Fuck you ACAB Free Palistine" on it.
 
 ### `2024_05_MA0051000_24-196-OF_INC`
 

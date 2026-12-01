@@ -212,9 +212,9 @@ Progress:
 
 | Status | Incidents |
 | :--- | ---: |
-| Received | 12 |
+| Received | 13 |
 | Denied | 2 |
-| In Progress | 128 |
+| In Progress | 127 |
 | **Total** | **142** |
 
 <!-- /progress2024 -->
