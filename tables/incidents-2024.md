@@ -30,23 +30,29 @@ A swastika was drawn in pink marker on the hood of a car parked in the lower par
 
 A swastika with the word "sigma" and an arrow pointing to it was drawn in permanent marker in the men's restroom at Pirone Park, along with "666" and other graffiti.
 
-### `2024_06_MA0090700_24010590_INC`
+### [`2024_06_MA0090700_24010590_INC`](https://drive.google.com/file/d/1UZi_13wWQEVqy3rPgW9uG5Mgp19SHvC1/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-06-21 | Belmont | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-06-21 | Belmont | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2024_09_MA0090700_24015304_INC`
+Someone added the words "and genocide" in pink letters beneath "Stand up to Jewish Hate" on a sign at Beth El Temple.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2024-09-10 | Belmont | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
-
-### `2024_09_MA0090700_24015466_INC`
+### [`2024_09_MA0090700_24015304_INC`](https://drive.google.com/file/d/1C3OJwzi71riM7hj9BkD6k8LcCl-L2L5T/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-09-12 | Belmont | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-09-10 | Belmont | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+A swastika was drawn in the shared student bathroom off the cafeteria at Belmont Middle and High School.
+
+### [`2024_09_MA0090700_24015466_INC`](https://drive.google.com/file/d/1uUQD0dl5544vsupjjpyQ4ynOE_J8z18C/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2024-09-12 | Belmont | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+A swastika, plus a second attempt at one, was etched in pencil into a town tree in front of a Jewish family's home on Upland Road.
 
 ### `2024_10_MA0050300_24-966-OF_INC`
 
@@ -294,11 +300,13 @@ A swastika with the word "sigma" and an arrow pointing to it was drawn in perman
 | --- | --- | --- | --- | --- | --- | --- |
 | 2024-12-16 | Cambridge | Simple Assault | Anti-Jewish | 1 | Not Applicable |  |
 
-### `2024_01_MA0110500_24-15-OF_INC`
+### [`2024_01_MA0110500_24-15-OF_INC`](https://drive.google.com/file/d/1Kc9lQ2PTBWwdFUgsYkqGmaa5Y1oouhzu/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-01-04 | Canton | Intimidation | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-01-04 | Canton | Intimidation | Anti-Jewish | 1 | Not Applicable | Received |
+
+Temple Beth David received an emailed bomb threat stating "I placed explosives inside of your Synagogue... You will all die," from the same address as an earlier threat.
 
 ### `2024_10_MA0091400_24-28226-OF_INC`
 
@@ -312,29 +320,37 @@ A swastika with the word "sigma" and an arrow pointing to it was drawn in perman
 | --- | --- | --- | --- | --- | --- | --- |
 | 2024-11-30 | Concord | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
 
-### `2024_02_MA0050500_24002861_INC`
+### [`2024_02_MA0050500_24002861_INC`](https://drive.google.com/file/d/1JMLsbEyeTDnNhnWX65IKsx7lqahjFetv/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-02-13 | Danvers | Destruction/Damage/Vandalism of Property | Anti-Black or African American; Anti-Jewish | 1 | Not Applicable |  |
+| 2024-02-13 | Danvers | Destruction/Damage/Vandalism of Property | Anti-Black or African American; Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2024_03_MA0050500_24004511_INC`
+A swastika and the words "Nigger" and "Koos" were spray painted in black paint on an unregistered white limousine parked in a lot.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2024-03-08 | Danvers | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
-
-### `2024_04_MA0050500_24006029_INC`
+### [`2024_03_MA0050500_24004511_INC`](https://drive.google.com/file/d/1iC8kHuisdk94BKnjoRCtKT4T48ykr-lN/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-04-01 | Danvers | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-03-08 | Danvers | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2024_09_MA0050500_24018217_INC`
+A large, backwards swastika was drawn in pencil on a school bathroom wall above the sink.
+
+### [`2024_04_MA0050500_24006029_INC`](https://drive.google.com/file/d/1j7-GvTDKBGU2PoZ1s6ME47Qc5VF8xA0u/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-09-26 | Danvers | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-04-01 | Danvers | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+A small swastika was drawn in crayon on a bathroom wall, reported to the Danvers High School resource officer.
+
+### [`2024_09_MA0050500_24018217_INC`](https://drive.google.com/file/d/1hKJXMIvxpBFxim44eBBNg3-ByxvjcMPr/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2024-09-26 | Danvers | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+A dime-sized swastika was drawn in pencil on the wall of a single-person cafeteria bathroom at a school.
 
 ### [`2024_03_MA0091800_24-002127_INC`](https://drive.google.com/file/d/1WhbQ6kU4_LYIPyEN8TAp_qgm3zzNYt7F/view)
 
@@ -360,11 +376,13 @@ A "We Stand With Israel" sign at a home on Beacon Street had an "X" spray-painte
 
 A swastika was spray-painted in black on the sidewalk on Grant Street near Howe Street.
 
-### `2024_02_MA0020900_24-49-OF_INC`
+### [`2024_02_MA0020900_24-49-OF_INC`](https://drive.google.com/file/d/1F4bb-6vpkUNrDkCVKu_QshKJnsyyVAMc/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-02-23 | Great Barrington | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-02-23 | Great Barrington | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+"FREE PALESTINE" and a Palestinian flag were painted on the side of Barrington Outfitters, whose Jewish owner felt it was a targeted attack, and similar graffiti appeared on a construction fence on Main Street and the Taconic Avenue underpass.
 
 ### `2024_05_MA0061000_24-626-OF_INC`
 
@@ -724,11 +742,13 @@ A resident reported that two "We Support Israel" lawn signs were stolen from his
 | --- | --- | --- | --- | --- | --- | --- |
 | 2024-11-11 | Northeastern University | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
 
-### `2024_04_MA0011100_24-95-OF_INC`
+### [`2024_04_MA0011100_24-95-OF_INC`](https://drive.google.com/file/d/1mXV8S-JV1P6ngHO3hMXFDAo0IahgmL16/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-04-25 | Provincetown | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-04-25 | Provincetown | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+A swastika was drawn on the inside of the restroom door at Liz's Place.
 
 ### `2024_03_MA0130400_24-16320-OF_INC`
 
@@ -850,17 +870,21 @@ Starbucks employees reported that a customer yelled that Abraham Lincoln on a $5
 | --- | --- | --- | --- | --- | --- | --- |
 | 2024-10-16 | Uxbridge | Intimidation \| Weapon Law Violations | Anti-Jewish \| - | 1 | Not Applicable |  |
 
-### `2024_03_MA0094700_24007485_INC`
+### [`2024_03_MA0094700_24007485_INC`](https://drive.google.com/file/d/1CfC42AMEs7VyvIE-T738vuO5pwbwQyST/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-03-04 | Waltham | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-03-04 | Waltham | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2024_06_MA0094700_24021380_INC`
+Five swastikas were drawn in black marker in the 6th- and 7th-grade boys' bathrooms at McDevitt Middle School, four in the 6th-grade bathroom and one on the 7th-grade bathroom door.
+
+### [`2024_06_MA0094700_24021380_INC`](https://drive.google.com/file/d/16qCbcbx9RWehuGHUKQtRZg8s5x6oZ37e/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-06-24 | Waltham | Destruction/Damage/Vandalism of Property | Anti-Black or African American; Anti-Jewish | 1 | Not Applicable |  |
+| 2024-06-24 | Waltham | Destruction/Damage/Vandalism of Property | Anti-Black or African American; Anti-Jewish | 1 | Not Applicable | Received |
+
+Several antisemitic and racist tags, along with repeated threats to kill and rape a named person, were found inside the abandoned Warren Hall on the Fernald property.
 
 ### `2024_08_MA0112600_2400024931_INC`
 
@@ -874,8 +898,10 @@ Starbucks employees reported that a customer yelled that Abraham Lincoln on a $5
 | --- | --- | --- | --- | --- | --- | --- |
 | 2024-11-03 | Williamstown | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
 
-### `2024_09_MA0095300_0406573_INC`
+### [`2024_09_MA0095300_0406573_INC`](https://drive.google.com/file/d/1pdg6y5IxrCG5Pd8LJIolVqc3zDdbfBLw/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-09-30 | Winchester | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-09-30 | Winchester | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+Two swastikas and the words "All Hail Hitler" were etched into the basketball court at Leonard Field.

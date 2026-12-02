@@ -1286,23 +1286,29 @@ A man reported that "fagget" was spray-painted on the sidewalk leading to his ap
 | --- | --- | --- | --- | --- | --- | --- |
 | 2025-03-02 | College of the Holy Cross | Destruction/Damage/Vandalism of Property | Anti-Black or African American | 1 | Not Applicable |  |
 
-### `2025_06_MA0091400_25-13848-OF_INC`
+### [`2025_06_MA0091400_25-13848-OF_INC`](https://drive.google.com/file/d/11CMB1_9cKlNS7MkpvI2Jv54WFeIUWizK/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-06-04 | Concord | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2025-06-04 | Concord | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2025_08_MA0091400_25-20138-OF_INC`
+A swastika was spray-painted on a ramp at the Concord-Carlisle High School skate park.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2025-08-13 | Concord | Destruction/Damage/Vandalism of Property | Anti-Black or African American | 1 | Not Applicable |  |
-
-### `2025_08_MA0091400_25-21182-OF_INC`
+### [`2025_08_MA0091400_25-20138-OF_INC`](https://drive.google.com/file/d/1-DsWpyhLw0MqUKPR-EpJwrfV863TAdjD/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-08-24 | Concord | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2025-08-13 | Concord | Destruction/Damage/Vandalism of Property | Anti-Black or African American | 1 | Not Applicable | Received |
+
+The n-word was written on a picnic table, and an unidentified symbol on another, along a trail off Baker Avenue near Concord Greene.
+
+### [`2025_08_MA0091400_25-21182-OF_INC`](https://drive.google.com/file/d/18YZpsKxK84nGjPp7lgcviX7VSM9gklCl/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2025-08-24 | Concord | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+A man was recorded on a security camera stomping on small Israeli flags and pulling up three lawn signs, one pro-Israel and two about kidnapped hostages, at a home whose pro-Israel flags and signs had been damaged or stolen before.
 
 ### [`2025_05_MA0050500_25011089_INC`](https://drive.google.com/file/d/1oT0D0PAeT2alMV1hjKFPtsNsUB-k6RXR/view)
 
@@ -1460,29 +1466,37 @@ A gray swastika was painted on the baseball dugout bench behind Hemenway School.
 
 A resident's "We Stand with Israel" yard sign was sprayed with red paint on both sides.
 
-### `2025_02_MA0111000_2025-I-00561_INC`
+### [`2025_02_MA0111000_2025-I-00561_INC`](https://drive.google.com/file/d/1FV_Ad5BKBR9c23LV_RVbbhdBVfZrrQ4A/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-02-04 | Franklin | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2025-02-04 | Franklin | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2025_02_MA0111000_2025-I-00562_INC`
+Red paint was put on both sides of a "We Stand With Israel" sign bearing a Star of David at Temple Etz Chaim, and the temple's own sign appeared to have been hit with thrown objects and one of its spotlights was painted red.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2025-02-04 | Franklin | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
-
-### `2025_03_MA0111000_2025-I-00547_INC`
+### [`2025_02_MA0111000_2025-I-00562_INC`](https://drive.google.com/file/d/1wrwK6JDn11mydAzWGRy6wtBEiStw2xeg/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-03-30 | Franklin | Destruction/Damage/Vandalism of Property | Anti-Black or African American | 1 | Not Applicable |  |
+| 2025-02-04 | Franklin | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2025_06_MA0111000_2025-FR-0088_INC`
+A swastika was spray-painted in black on the ground near the entrance of the Sunoco gas station at 43 East Central Street.
+
+### [`2025_03_MA0111000_2025-I-00547_INC`](https://drive.google.com/file/d/1-kka4dzArWI1ZntrcahiT5AeudXG2Esg/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-06-16 | Franklin | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2025-03-30 | Franklin | Destruction/Damage/Vandalism of Property | Anti-Black or African American | 1 | Not Applicable | Received |
+
+Someone wrote "GET READY DIRTY ASS NIGGERS" and, about a week later, "Faggots Beware" in black marker inside the same elevator at the Westerly apartment complex on Woodview Way.
+
+### [`2025_06_MA0111000_2025-FR-0088_INC`](https://drive.google.com/file/d/1xmM7seE7iWanu3kRevq9KS5c-hNMU8dc/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2025-06-16 | Franklin | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+A swastika was engraved on a wooden post inside the first-base dugout of a baseball field at Fletcher's Field.
 
 ### [`2025_01_MA0061000_25-98-OF_INC`](https://drive.google.com/file/d/1wGVQ67DjHpT4vqd5TaJKRpNGB8NBBTVd/view)
 
