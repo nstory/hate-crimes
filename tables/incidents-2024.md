@@ -398,11 +398,13 @@ A swastika was spray-painted in black on the sidewalk on Grant Street near Howe 
 
 A man reported that, while his car was parked at Stables Restaurant, someone scribbled over the "I Stand With Israel" decal on its back window in permanent marker and wrote "Fuck you ACAB Free Palistine" on it.
 
-### `2024_05_MA0051000_24-196-OF_INC`
+### [`2024_05_MA0051000_24-196-OF_INC`](https://drive.google.com/file/d/138g8Em-Ox8ojfzni2xt-l4YjzcLAMJyA/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-05-12 | Hamilton | Destruction/Damage/Vandalism of Property | Anti-Black or African American; Anti-Jewish | 1 | Not Applicable |  |
+| 2024-05-12 | Hamilton | Destruction/Damage/Vandalism of Property | Anti-Black or African American; Anti-Jewish | 1 | Not Applicable | Received |
+
+Graffiti including "gay," "fag," "long live Hitler" and the n-word, along with drawings of genitals, was spray-painted in light blue on the gazebo floor and playground equipment at Patton Park.
 
 ### `2024_09_MA0096200_20240001802A_INC`
 

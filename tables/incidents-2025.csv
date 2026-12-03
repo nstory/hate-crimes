@@ -44,7 +44,7 @@ month_ddocname,agency_pub_agency_name,incident_date,incident_offense_count,incid
 2025_02_MA0110600_25-73-OF_INC,Cohasset,2025-02-21,1,Destruction/Damage/Vandalism of Property,Anti-Gay (Male),1,Not Applicable,,,
 2025_02_MA0110700_25-006294_INC,Dedham,2025-02-21,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,Denied,,
 2025_02_MA0096200_2025-00284_INC,Harvard University,2025-02-22,1,Aggravated Assault,Anti-Physical Disability,2,Not Applicable,,,
-2025_02_MA0122000_25-5209-OF_INC,Plymouth,2025-02-23,1,Simple Assault,Anti-Gay (Male),1,Not Applicable,,,
+2025_02_MA0122000_25-5209-OF_INC,Plymouth,2025-02-23,1,Simple Assault,Anti-Gay (Male),1,Not Applicable,Received,"A man reported that, while he was walking on Long Pond Road, a stranger called him ""a fucking faggot,"" pushed him with both hands, spat on his cheek and knocked his phone out of his hand.",https://drive.google.com/file/d/197RzTp2yGhm9J68kNdo-L6rZVyxxfks0/view
 2025_02_MA0130100_252015248_INC,Boston,2025-02-25,1,Intimidation,Anti-Jewish,1,Not Applicable,,,
 2025_02_MA0130100_252015418_INC,Boston,2025-02-25,1,Destruction/Damage/Vandalism of Property,Anti-Other Race/Ethnicity/Ancestry,1,Not Applicable,,,
 2025_02_MA0130100_252015485_INC,Boston,2025-02-26,1,Simple Assault,Anti-Black or African American; Anti-Hispanic or Latino,1,Not Applicable,,,
@@ -147,7 +147,7 @@ month_ddocname,agency_pub_agency_name,incident_date,incident_offense_count,incid
 2025_05_MA0093000_25009533_INC,Medford,2025-05-24,1,Intimidation,Anti-Black or African American,1,Not Applicable,,,
 2025_05_MA0142600_25-195-AR_INC,Lunenburg,2025-05-26,1,Aggravated Assault,Anti-Black or African American,1,Not Applicable,,,
 2025_05_MA0050500_25011089_INC,Danvers,2025-05-27,1,Destruction/Damage/Vandalism of Property,Anti-Black or African American; Anti-Jewish,1,Not Applicable,Received,A swastika and what the caller described as Kanye West portrayed as a monkey were drawn on a slide at the Plains Park playground.,https://drive.google.com/file/d/1oT0D0PAeT2alMV1hjKFPtsNsUB-k6RXR/view
-2025_05_MA0122000_25-14636-OF_INC,Plymouth,2025-05-27,1,Destruction/Damage/Vandalism of Property,Anti-Black or African American,1,Not Applicable,,,
+2025_05_MA0122000_25-14636-OF_INC,Plymouth,2025-05-27,1,Destruction/Damage/Vandalism of Property,Anti-Black or African American,1,Not Applicable,Received,"A Redbrook Apartments resident reported that someone wrote ""Nigger"" and drew genitals in the dust on the hood of his car.",https://drive.google.com/file/d/1U4KYA_3l6EPk5o3h36Fj-56HB0FLjFZK/view
 2025_05_MA0090200_25013594_INC,Arlington,2025-05-28,1,Simple Assault,Anti-Mental Disability,1,Not Applicable,Received,A Whole Foods employee reported that her supervisor grabbed her wrist and has repeatedly mocked her disability.,https://drive.google.com/file/d/1pUQWnQv0X_QuLHmDfM9-JcxbVxMKozLI/view
 2025_05_MA0091100_25004773_INC,Cambridge,2025-05-29,1,Intimidation,Anti-Gay (Male),1,Not Applicable,,,
 2025_05_MA0093000_25009880_INC,Medford,2025-05-29,1,Destruction/Damage/Vandalism of Property,Anti-Black or African American,1,Not Applicable,,,
@@ -194,7 +194,7 @@ month_ddocname,agency_pub_agency_name,incident_date,incident_offense_count,incid
 2025_06_MA0091100_25005643_INC,Cambridge,2025-06-23,1,Aggravated Assault,Anti-Black or African American,1,Not Applicable,,,
 2025_06_MA0130100_252051024_INC,Boston,2025-06-24,1,Intimidation,Anti-Asian,1,Not Applicable,,,
 2025_06_MA0091100_25005752_INC,Cambridge,2025-06-25,1,Intimidation,Anti-Jewish,1,Not Applicable,,,
-2025_06_MA0112600_2500021566_INC,Westwood,2025-06-25,1,All Other Larceny,"Anti-Lesbian, Gay, Bisexual, or Transgender (Mixed Group)",1,Not Applicable,,,
+2025_06_MA0112600_2500021566_INC,Westwood,2025-06-25,1,All Other Larceny,"Anti-Lesbian, Gay, Bisexual, or Transgender (Mixed Group)",1,Not Applicable,Received,Pride yard signs were stolen from the front yards of two homes on School Street.,https://drive.google.com/file/d/1-rcqF9pPXYm1QiTLq-zPwsB5au2cOMmo/view
 2025_06_MA0112100_0668372_INC,Randolph,2025-06-26,1,Intimidation,Anti-Islamic (Muslim),1,Not Applicable,,,
 2025_06_MA0130100_252051643_INC,Boston,2025-06-26,1,Aggravated Assault,Anti-Gay (Male),1,Not Applicable,,,
 2025_06_MA0130100_252052031_INC,Boston,2025-06-27,2,Simple Assault | Intimidation,- | Anti-Gay (Male),2,Not Applicable,,,
@@ -210,7 +210,7 @@ month_ddocname,agency_pub_agency_name,incident_date,incident_offense_count,incid
 2025_07_MA0093900_25038100_INC,Somerville,2025-07-03,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,,,
 2025_07_MA0130100_252053844_INC,Boston,2025-07-03,1,Intimidation,Anti-Asian,1,Victim Refused to Cooperate,,,
 2025_07_MA0143300_2500011707_INC,Northborough,2025-07-03,1,Destruction/Damage/Vandalism of Property,Anti-Black or African American,1,Not Applicable,,,
-2025_07_MA0122000_25-18947-OF_INC,Plymouth,2025-07-05,1,Intimidation,Anti-Black or African American,1,Not Applicable,,,
+2025_07_MA0122000_25-18947-OF_INC,Plymouth,2025-07-05,1,Intimidation,Anti-Black or African American,1,Not Applicable,Received,"A Dunkin' drive-through employee and a customer reported that, during an argument at the window, a passenger got out of a car, pointed at the employee and said, ""I will shoot you, you fucking nigger.""",https://drive.google.com/file/d/1wzh6K0oeUCVhpArUVCMqlbhH3koiIV1n/view
 2025_07_MA0130100_252054151_INC,Boston,2025-07-05,1,Simple Assault,Anti-Gay (Male),1,Not Applicable,,,
 2025_07_MA0094700_25023218_INC,Waltham,2025-07-06,1,Destruction/Damage/Vandalism of Property,Anti-Black or African American,1,Not Applicable,Received,"Graffiti including ""niggers leave now,"" ""get to stepping nigger"" and ""kill all niggers"" was written on the walls of the McLaughlin Administration Building and on guardrails around it.",https://drive.google.com/file/d/1Y8wj6300trd5F-HZi0SODQAFyJJI51wG/view
 2025_07_MA008239E_25-202-OF_INC,Mount Holyoke College,2025-07-10,2,Burglary/Breaking & Entering | Destruction/Damage/Vandalism of Property,- | Anti-Transgender,1,Not Applicable,,,
@@ -292,7 +292,7 @@ month_ddocname,agency_pub_agency_name,incident_date,incident_offense_count,incid
 2025_09_MA0091100_25008385_INC,Cambridge,2025-09-07,2,Kidnapping/Abduction | Aggravated Assault,Anti-Asian | Anti-Asian,1,Not Applicable,,,
 2025_09_MA0093900_25055467_INC,Somerville,2025-09-07,1,Aggravated Assault,Anti-Islamic (Muslim); Anti-Arab,1,Not Applicable,,,
 2025_09_MA0130100_252074453_INC,Boston,2025-09-07,1,Aggravated Assault,Anti-Black or African American,1,Not Applicable,,,
-2025_09_MA0122000_25-26226-OF_INC,Plymouth,2025-09-09,1,Destruction/Damage/Vandalism of Property,Anti-Black or African American,1,Not Applicable,,,
+2025_09_MA0122000_25-26226-OF_INC,Plymouth,2025-09-09,1,Destruction/Damage/Vandalism of Property,Anti-Black or African American,1,Not Applicable,Received,"""NIGGERS"" and ""I HATE NIGGERS"" with a Confederate flag were spray-painted on the jetty at the Town Wharf.",https://drive.google.com/file/d/16FhvXpOyWrI0H4AGin4awET99sZrDObU/view
 2025_09_MA0130100_252075596_INC,Boston,2025-09-10,1,Aggravated Assault,Anti-Black or African American,1,Not Applicable,,,
 2025_09_MA0130100_252075616_INC,Boston,2025-09-10,1,Intimidation,Anti-Black or African American,1,Victim Refused to Cooperate,,,
 2025_09_MA0093900_25056517_INC,Somerville,2025-09-11,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,,,
@@ -354,7 +354,7 @@ month_ddocname,agency_pub_agency_name,incident_date,incident_offense_count,incid
 2025_10_MA0130100_252089874_INC,Boston,2025-10-23,1,Intimidation,Anti-Black or African American,1,Not Applicable,,,
 2025_10_MA0091100_25010031_INC,Cambridge,2025-10-24,1,Simple Assault,Anti-White; Anti-Black or African American,2,Not Applicable,,,
 2025_10_MA0091700_0952353_INC,Everett,2025-10-24,1,Intimidation,Anti-Hispanic or Latino,1,Not Applicable,Denied,,
-2025_10_MA0122000_25-30960-OF_INC,Plymouth,2025-10-24,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,,,
+2025_10_MA0122000_25-30960-OF_INC,Plymouth,2025-10-24,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,Received,"A small swastika was drawn in black marker on the office door of the administrator at Plymouth Harborside Healthcare, an assisted living facility.",https://drive.google.com/file/d/10hlmc6P5_zw0tNmFWgPDuYYD-CTzR75v/view
 2025_10_MA0144300_202500040285_INC,Shrewsbury,2025-10-25,1,Destruction/Damage/Vandalism of Property,Anti-Black or African American,1,Not Applicable,,,
 2025_10_MA0091800_25-006629_INC,Framingham,2025-10-26,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,Received,"A resident's ""We Stand with Israel"" yard sign was sprayed with red paint on both sides.",https://drive.google.com/file/d/1fX7g9BDd-1hI_N7_aVEVabEn_N7ZOMsg/view
 2025_10_MA0130100_252090543_INC,Boston,2025-10-26,1,Simple Assault,Anti-Black or African American,1,Not Applicable,,,
@@ -366,7 +366,7 @@ month_ddocname,agency_pub_agency_name,incident_date,incident_offense_count,incid
 2025_11_MA0023100_25-210-OF_INC,Williamstown,2025-11-02,1,Simple Assault,Anti-White,1,Not Applicable,,,
 2025_11_MA0130100_252092873_INC,Boston,2025-11-02,1,Destruction/Damage/Vandalism of Property,Anti-Black or African American,1,Not Applicable,,,
 2025_11_MA0144800_25-394-OF_INC,Sturbridge,2025-11-02,1,Simple Assault,Anti-Mental Disability,1,Not Applicable,,,
-2025_11_MA0112600_2500038411_INC,Westwood,2025-11-03,1,Destruction/Damage/Vandalism of Property,Anti-Black or African American,1,Not Applicable,,,
+2025_11_MA0112600_2500038411_INC,Westwood,2025-11-03,1,Destruction/Damage/Vandalism of Property,Anti-Black or African American,1,Not Applicable,Received,"A Black resident of Westwood Glen reported that a downstairs neighbor has repeatedly made racist remarks and called him a gang member and drug dealer, and that nails were twice placed in his car's tires overnight.",https://drive.google.com/file/d/18rk2enIGNRJQSuniji-B0sDYEkUV_nTj/view
 2025_11_MA0071800_25-13238-OF_INC,Springfield,2025-11-04,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,Received,A swastika was carved into the door of a Jewish student's dorm room in the Lakeside dorms at Springfield College.,https://drive.google.com/file/d/11RqwUrCfEP-GHbiyUDokhGWZQ3dVdXS7/view
 2025_11_MA0130400_25-62393-AR_INC,Revere,2025-11-05,1,Aggravated Assault,Anti-Hispanic or Latino,1,Not Applicable,,,
 2025_11_MA0130500_25-1373-OF_INC,Winthrop,2025-11-05,2,Aggravated Assault | Shoplifting,Anti-White | -,1,Not Applicable,,,
@@ -411,7 +411,7 @@ month_ddocname,agency_pub_agency_name,incident_date,incident_offense_count,incid
 2025_12_MA0091100_25011655_INC,Cambridge,2025-12-14,1,Destruction/Damage/Vandalism of Property,Anti-Black or African American,1,Not Applicable,,,
 2025_12_MA0140700_25-382-OF_INC,Bolton,2025-12-14,1,All Other Larceny,Anti-Lesbian (Female),1,Not Applicable,,,
 2025_12_MA0091100_25011688_INC,Cambridge,2025-12-15,1,Rape,Anti-Black or African American,1,Not Applicable,,,
-2025_12_MA0112600_2500043863_INC,Westwood,2025-12-15,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,,,
+2025_12_MA0112600_2500043863_INC,Westwood,2025-12-15,1,Destruction/Damage/Vandalism of Property,Anti-Jewish,1,Not Applicable,Received,"Two swastikas, one circled, were drawn in pencil on desks in a classroom at Westwood High School.",https://drive.google.com/file/d/1oW7QgdBaNJDGNp4RPKg0Y87vpZTLG9Rv/view
 2025_12_MA0011500_25-764-AR_INC,Yarmouth,2025-12-16,1,Aggravated Assault,Anti-Asian,1,Not Applicable,,,
 2025_12_MA0093300_25047501_INC,Newton,2025-12-16,1,Destruction/Damage/Vandalism of Property,Anti-Black or African American; Anti-Jewish,1,Not Applicable,Denied,,
 2025_12_MA0040600_2025009235_INC,Tisbury,2025-12-17,1,Intimidation,Anti-Jewish,1,Not Applicable,,,

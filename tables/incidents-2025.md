@@ -2076,35 +2076,45 @@ A swastika was drawn on a utility box in an alley off Union Street in Newton Cen
 | --- | --- | --- | --- | --- | --- | --- |
 | 2025-12-26 | Plainville | Aggravated Assault | Anti-Other Race/Ethnicity/Ancestry | 1 | Not Applicable |  |
 
-### `2025_02_MA0122000_25-5209-OF_INC`
+### [`2025_02_MA0122000_25-5209-OF_INC`](https://drive.google.com/file/d/197RzTp2yGhm9J68kNdo-L6rZVyxxfks0/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-02-23 | Plymouth | Simple Assault | Anti-Gay (Male) | 1 | Not Applicable |  |
+| 2025-02-23 | Plymouth | Simple Assault | Anti-Gay (Male) | 1 | Not Applicable | Received |
 
-### `2025_05_MA0122000_25-14636-OF_INC`
+A man reported that, while he was walking on Long Pond Road, a stranger called him "a fucking faggot," pushed him with both hands, spat on his cheek and knocked his phone out of his hand.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2025-05-27 | Plymouth | Destruction/Damage/Vandalism of Property | Anti-Black or African American | 1 | Not Applicable |  |
-
-### `2025_07_MA0122000_25-18947-OF_INC`
+### [`2025_05_MA0122000_25-14636-OF_INC`](https://drive.google.com/file/d/1U4KYA_3l6EPk5o3h36Fj-56HB0FLjFZK/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-07-05 | Plymouth | Intimidation | Anti-Black or African American | 1 | Not Applicable |  |
+| 2025-05-27 | Plymouth | Destruction/Damage/Vandalism of Property | Anti-Black or African American | 1 | Not Applicable | Received |
 
-### `2025_09_MA0122000_25-26226-OF_INC`
+A Redbrook Apartments resident reported that someone wrote "Nigger" and drew genitals in the dust on the hood of his car.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2025-09-09 | Plymouth | Destruction/Damage/Vandalism of Property | Anti-Black or African American | 1 | Not Applicable |  |
-
-### `2025_10_MA0122000_25-30960-OF_INC`
+### [`2025_07_MA0122000_25-18947-OF_INC`](https://drive.google.com/file/d/1wzh6K0oeUCVhpArUVCMqlbhH3koiIV1n/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-10-24 | Plymouth | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2025-07-05 | Plymouth | Intimidation | Anti-Black or African American | 1 | Not Applicable | Received |
+
+A Dunkin' drive-through employee and a customer reported that, during an argument at the window, a passenger got out of a car, pointed at the employee and said, "I will shoot you, you fucking nigger."
+
+### [`2025_09_MA0122000_25-26226-OF_INC`](https://drive.google.com/file/d/16FhvXpOyWrI0H4AGin4awET99sZrDObU/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2025-09-09 | Plymouth | Destruction/Damage/Vandalism of Property | Anti-Black or African American | 1 | Not Applicable | Received |
+
+"NIGGERS" and "I HATE NIGGERS" with a Confederate flag were spray-painted on the jetty at the Town Wharf.
+
+### [`2025_10_MA0122000_25-30960-OF_INC`](https://drive.google.com/file/d/10hlmc6P5_zw0tNmFWgPDuYYD-CTzR75v/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2025-10-24 | Plymouth | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+A small swastika was drawn in black marker on the office door of the administrator at Plymouth Harborside Healthcare, an assisted living facility.
 
 ### [`2025_06_MA0011100_25-266-OF_INC`](https://drive.google.com/file/d/1uFvNeTiugyi7hX8WfcEuXVfsQtg5oahJ/view)
 
@@ -2664,23 +2674,29 @@ A resident's Palestinian flag was ripped from a pole on the front of his house.
 | --- | --- | --- | --- | --- | --- | --- |
 | 2025-05-19 | Westford | Aggravated Assault | Anti-Asian | 2 | Not Applicable |  |
 
-### `2025_06_MA0112600_2500021566_INC`
+### [`2025_06_MA0112600_2500021566_INC`](https://drive.google.com/file/d/1-rcqF9pPXYm1QiTLq-zPwsB5au2cOMmo/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-06-25 | Westwood | All Other Larceny | Anti-Lesbian, Gay, Bisexual, or Transgender (Mixed Group) | 1 | Not Applicable |  |
+| 2025-06-25 | Westwood | All Other Larceny | Anti-Lesbian, Gay, Bisexual, or Transgender (Mixed Group) | 1 | Not Applicable | Received |
 
-### `2025_11_MA0112600_2500038411_INC`
+Pride yard signs were stolen from the front yards of two homes on School Street.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2025-11-03 | Westwood | Destruction/Damage/Vandalism of Property | Anti-Black or African American | 1 | Not Applicable |  |
-
-### `2025_12_MA0112600_2500043863_INC`
+### [`2025_11_MA0112600_2500038411_INC`](https://drive.google.com/file/d/18rk2enIGNRJQSuniji-B0sDYEkUV_nTj/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-12-15 | Westwood | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2025-11-03 | Westwood | Destruction/Damage/Vandalism of Property | Anti-Black or African American | 1 | Not Applicable | Received |
+
+A Black resident of Westwood Glen reported that a downstairs neighbor has repeatedly made racist remarks and called him a gang member and drug dealer, and that nails were twice placed in his car's tires overnight.
+
+### [`2025_12_MA0112600_2500043863_INC`](https://drive.google.com/file/d/1oW7QgdBaNJDGNp4RPKg0Y87vpZTLG9Rv/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2025-12-15 | Westwood | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+Two swastikas, one circled, were drawn in pencil on desks in a classroom at Westwood High School.
 
 ### `2025_04_MA0112700_25-17988_INC`
 
