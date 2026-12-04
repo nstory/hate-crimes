@@ -1586,35 +1586,41 @@ A Black man reported that a man under a harassment prevention order phoned him, 
 | --- | --- | --- | --- | --- | --- | --- |
 | 2025-02-04 | Holbrook | Aggravated Assault \| Intimidation | Anti-Black or African American \| - | 2 | Not Applicable |  |
 
-### `2025_04_MA0071000_IN-25-02508_INC`
+### [`2025_04_MA0071000_IN-25-02508_INC`](https://drive.google.com/file/d/1YtAw_M9IpC7DTsYo1U1-To4L4e5sW8be/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-04-02 | Holyoke | Simple Assault | Anti-Hispanic or Latino | 1 | Not Applicable |  |
+| 2025-04-02 | Holyoke | Simple Assault | Anti-Hispanic or Latino | 1 | Not Applicable | Received |
 
-### `2025_04_MA0071000_IN-25-02855_INC`
+A Circle K clerk reported that a customer called him a "stupid Indian," said "You are good for nothing in this country," spat in his face and threatened to shoot him.
+
+### [`2025_04_MA0071000_IN-25-02855_INC`](https://drive.google.com/file/d/12sFP8vUeXy19ca4eliwkJQAMkXvKeg1k/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-04-15 | Holyoke | Destruction/Damage/Vandalism of Property | Anti-Other Christian | 1 | Not Applicable |  |
+| 2025-04-15 | Holyoke | Destruction/Damage/Vandalism of Property | Anti-Other Christian | 1 | Not Applicable | Received |
+
+Someone threw a large piece of concrete through a window of the Iglesia Pentecostal Moldeados Para Su Gloria church on High Street.
 
 ### `2025_06_MA0071000_IN-25-04803_INC`
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-06-10 | Holyoke | Aggravated Assault | Anti-Hispanic or Latino; Anti-Gay (Male) | 1 | Not Applicable |  |
+| 2025-06-10 | Holyoke | Aggravated Assault | Anti-Hispanic or Latino; Anti-Gay (Male) | 1 | Not Applicable | Denied |
 
 ### `2025_09_MA0071000_IN-25-08985_INC`
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-09-27 | Holyoke | Intimidation | Anti-Gay (Male) | 1 | Not Applicable |  |
+| 2025-09-27 | Holyoke | Intimidation | Anti-Gay (Male) | 1 | Not Applicable | Denied |
 
-### `2025_11_MA0071000_IN-25-10814_INC`
+### [`2025_11_MA0071000_IN-25-10814_INC`](https://drive.google.com/file/d/1gdC1280XF_4s0DHMdPFCybVFqKufV5Cs/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-11-26 | Holyoke | Intimidation | Anti-Transgender | 1 | Not Applicable |  |
+| 2025-11-26 | Holyoke | Intimidation | Anti-Transgender | 1 | Not Applicable | Received |
+
+A woman reported that her neighbor texted her landlord that he would "punch her in the mouth," and that he and another resident had screamed slurs at her such as "carpet muncher" and posted anti-gay notices.
 
 ### `2025_06_MA0121100_25-364-OF_INC`
 
@@ -2158,23 +2164,29 @@ A bicyclist on Commercial Street reported that a driver called him a "fag," got 
 | --- | --- | --- | --- | --- | --- | --- |
 | 2025-11-10 | Quincy | Simple Assault | Anti-Gay (Male) | 1 | Not Applicable |  |
 
-### `2025_05_MA0112100_0664934_INC`
+### [`2025_05_MA0112100_0664934_INC`](https://drive.google.com/file/d/17wHFdl_nX6Q4Vrrp9kkeNCa-3lxcHb22/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-05-07 | Randolph | Intimidation | Anti-Gay (Male) | 1 | Not Applicable |  |
+| 2025-05-07 | Randolph | Intimidation | Anti-Gay (Male) | 1 | Not Applicable | Received |
 
-### `2025_06_MA0112100_0668372_INC`
+A man reported that another man threatened him with a possible firearm on Warren Street.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2025-06-26 | Randolph | Intimidation | Anti-Islamic (Muslim) | 1 | Not Applicable |  |
-
-### `2025_08_MA0112100_0672749_INC`
+### [`2025_06_MA0112100_0668372_INC`](https://drive.google.com/file/d/1DR6ukENA5on6cAG9sxp08vftvZPt5t8V/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-08-29 | Randolph | Intimidation | Anti-Black or African American | 1 | Not Applicable |  |
+| 2025-06-26 | Randolph | Intimidation | Anti-Islamic (Muslim) | 1 | Not Applicable | Received |
+
+A man reported that a former co-worker sent him political messages on Instagram, said he had unregistered guns and said he would go to the man's family's house that day and kill all of them.
+
+### [`2025_08_MA0112100_0672749_INC`](https://drive.google.com/file/d/18o9HofPSqJFW8RS-ERohiIaZq3Zmylqi/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2025-08-29 | Randolph | Intimidation | Anti-Black or African American | 1 | Not Applicable | Received |
+
+A man on Ward Street reported that another man threatened him and used racial slurs.
 
 ### `2025_11_MA0130400_25-62393-AR_INC`
 
