@@ -195,9 +195,9 @@ Gathering the incident reports is a work in progress. This table tracks our prog
 
 | Status | All Incidents | Antisemitic Incidents |
 | :--- | ---: | ---: |
-| Received | 101 | 40 |
+| Received | 119 | 58 |
 | Denied | 31 | 3 |
-| In Progress | 295 | 62 |
+| In Progress | 277 | 44 |
 | **Total** | **427** | **105** |
 
 <!-- /progress2025 -->

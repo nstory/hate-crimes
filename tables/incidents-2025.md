@@ -278,11 +278,13 @@ A woman reported that a man blocked her path on the sidewalk next to CVS on Alex
 | --- | --- | --- | --- | --- | --- | --- |
 | 2025-02-16 | Boston | Intimidation | Anti-Black or African American | 1 | Victim Refused to Cooperate |  |
 
-### `2025_02_MA0130100_252015248_INC`
+### [`2025_02_MA0130100_252015248_INC`](https://drive.google.com/file/d/1ksjzBAMkGM9BCgOZ8F9ChQdVrfyDAddT/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-02-25 | Boston | Intimidation | Anti-Jewish | 1 | Not Applicable |  |
+| 2025-02-25 | Boston | Intimidation | Anti-Jewish | 1 | Not Applicable | Received |
+
+A writer received an email from a stranger, sent after her HuffPost article about religion ending a relationship was published, with the subject "EWWWWWWW" and the message "Die in a fire, jew."
 
 ### `2025_02_MA0130100_252015418_INC`
 
@@ -296,17 +298,21 @@ A woman reported that a man blocked her path on the sidewalk next to CVS on Alex
 | --- | --- | --- | --- | --- | --- | --- |
 | 2025-02-26 | Boston | Simple Assault | Anti-Black or African American; Anti-Hispanic or Latino | 1 | Not Applicable |  |
 
-### `2025_03_MA0130100_252017208_INC`
+### [`2025_03_MA0130100_252017208_INC`](https://drive.google.com/file/d/1F7Yyvfxkia8KbZ0scCYGot6RDmcYFd_Q/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-03-04 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2025-03-04 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2025_03_MA0130100_252017799_INC`
+A man spat on a window displaying an Israeli flag at the Combined Jewish Philanthropies building on High Street.
+
+### [`2025_03_MA0130100_252017799_INC`](https://drive.google.com/file/d/1-IvjsdcBrwv24WA8E8ipoHcGvVipPVvM/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-03-06 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Victim Refused to Cooperate |  |
+| 2025-03-06 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Victim Refused to Cooperate | Received |
+
+A man spat on the window displaying an Israeli flag at the Combined Jewish Philanthropies building on High Street, and the security supervisor reported that the same man had done so multiple times before.
 
 ### `2025_03_MA0130100_252018817_INC`
 
@@ -344,11 +350,13 @@ A woman reported that a man blocked her path on the sidewalk next to CVS on Alex
 | --- | --- | --- | --- | --- | --- | --- |
 | 2025-03-28 | Boston | Intimidation | Anti-Black or African American | 1 | Not Applicable |  |
 
-### `2025_04_MA0130100_252040953_INC`
+### [`2025_04_MA0130100_252040953_INC`](https://drive.google.com/file/d/1sySuc0Nfs87IPdfrZY9ZlGYv3IRoRCPm/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-04-16 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2025-04-16 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+The bronze veteran medallion was stolen from the headstone of a man's father at the Independent Pride of Boston Cemetery, a Jewish cemetery where these medallions have repeatedly gone missing.
 
 ### `2025_04_MA0130100_252030234_INC`
 
@@ -374,11 +382,13 @@ A woman reported that a man blocked her path on the sidewalk next to CVS on Alex
 | --- | --- | --- | --- | --- | --- | --- |
 | 2025-04-21 | Boston | Destruction/Damage/Vandalism of Property | Anti-Gay (Male) | 1 | Prosecution Declined |  |
 
-### `2025_05_MA0130100_252034564_INC`
+### [`2025_05_MA0130100_252034564_INC`](https://drive.google.com/file/d/1x-G1YmD5Z_TX98nbY7WUP3VRo4iZcv4J/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-05-02 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2025-05-02 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+A man walking with a group spat on the front of the Combined Jewish Philanthropies building, which displays Jewish symbols, as his companions reacted approvingly; the building had been spat on before.
 
 ### `2025_05_MA0130100_252035360_INC`
 
@@ -452,11 +462,13 @@ A woman reported that a man blocked her path on the sidewalk next to CVS on Alex
 | --- | --- | --- | --- | --- | --- | --- |
 | 2025-06-07 | Boston | Aggravated Assault | Anti-Gay (Male) | 1 | Not Applicable |  |
 
-### `2025_06_MA0130100_252046403_INC`
+### [`2025_06_MA0130100_252046403_INC`](https://drive.google.com/file/d/1Z91HjaPOkG3MyYm5iK1l0YKQS7Gc1im6/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-06-09 | Boston | Intimidation | Anti-Jewish | 1 | Victim Refused to Cooperate |  |
+| 2025-06-09 | Boston | Intimidation | Anti-Jewish | 1 | Victim Refused to Cooperate | Received |
+
+Employees at an Atrius Health office on Brookline Avenue reported that a patient walked into the lobby saying he wanted to kill all American Jews and to punch a Jewish staff member, the third time he had made such threats at Atrius facilities.
 
 ### `2025_06_MA0130100_252046784_INC`
 
@@ -482,11 +494,13 @@ A woman reported that a man blocked her path on the sidewalk next to CVS on Alex
 | --- | --- | --- | --- | --- | --- | --- |
 | 2025-06-17 | Boston | Aggravated Assault \| Intimidation \| Destruction/Damage/Vandalism of Property | Anti-Hispanic or Latino \| Anti-Lesbian (Female) \| Anti-Hispanic or Latino | 3 | Victim Refused to Cooperate |  |
 
-### `2025_06_MA0130100_252049220_INC`
+### [`2025_06_MA0130100_252049220_INC`](https://drive.google.com/file/d/1XmVt1F_d4v60vq7AAdKtjVvcE-EZ7-aO/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-06-18 | Boston | Intimidation | Anti-Jewish | 1 | Not Applicable |  |
+| 2025-06-18 | Boston | Intimidation | Anti-Jewish | 1 | Not Applicable | Received |
+
+A typed letter reading "I kill you all, will kill Jews here. Have guns n wife" was mailed to the Kollel of Greater Boston in Brighton.
 
 ### `2025_06_MA0130100_252050109_INC`
 
@@ -554,11 +568,13 @@ A woman reported that a man blocked her path on the sidewalk next to CVS on Alex
 | --- | --- | --- | --- | --- | --- | --- |
 | 2025-07-14 | Boston | Intimidation | Anti-Lesbian (Female) | 1 | Not Applicable |  |
 
-### `2025_07_MA0130100_252058395_INC`
+### [`2025_07_MA0130100_252058395_INC`](https://drive.google.com/file/d/1A9_KyfCIYdiMjmwWgvWHathRfcD0YNIo/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-07-18 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2025-07-18 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+Someone put a "PEACE PALESTINE" sticker on a flyer and left a luggage tag with red and white threads and a written message on the outdoor bulletin board behind the Boston Synagogue, which has had similar incidents before.
 
 ### `2025_07_MA0130100_252058816_INC`
 
@@ -698,11 +714,13 @@ A woman reported that a man blocked her path on the sidewalk next to CVS on Alex
 | --- | --- | --- | --- | --- | --- | --- |
 | 2025-09-15 | Boston | Destruction/Damage/Vandalism of Property | Anti-Black or African American | 1 | Not Applicable |  |
 
-### `2025_09_MA0130100_252078130_INC`
+### [`2025_09_MA0130100_252078130_INC`](https://drive.google.com/file/d/1om5pEh2IESrq7tgPgAh_p7o8vt1Dvg2W/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-09-17 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2025-09-17 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+Someone drew a Nazi symbol in charcoal on the front step of an apartment building on Commonwealth Avenue.
 
 ### `2025_09_MA0130100_252078080_INC`
 
@@ -746,17 +764,21 @@ A woman reported that a man blocked her path on the sidewalk next to CVS on Alex
 | --- | --- | --- | --- | --- | --- | --- |
 | 2025-09-28 | Boston | Intimidation \| Destruction/Damage/Vandalism of Property | Anti-Gay (Male) \| Anti-Gay (Male) | 1 | Not Applicable |  |
 
-### `2025_09_MA0130100_252081726_INC`
+### [`2025_09_MA0130100_252081726_INC`](https://drive.google.com/file/d/11zLEdqyGxS9vvFzRUrGgc1Bax56vUJzs/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-09-28 | Boston | Aggravated Assault \| Simple Assault | Anti-Jewish \| - | 3 | Not Applicable |  |
+| 2025-09-28 | Boston | Aggravated Assault \| Simple Assault | Anti-Jewish \| - | 3 | Not Applicable | Received |
 
-### `2025_09_MA0130100_252082937_INC`
+A man reported that four men on Commonwealth Avenue near Kenmore Square shouted "Dirty Jew," "Go back to Israel," "Free Palestine" and "Snoz boy" at him and his cousin, then punched and kicked him, leaving a cut on his cheek; he said he is not Jewish.
+
+### [`2025_09_MA0130100_252082937_INC`](https://drive.google.com/file/d/1no-5IdnzkDenzOe01-TgR5zad5GIfhZ6/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-09-29 | Boston | Intimidation | Anti-Jewish | 1 | Not Applicable |  |
+| 2025-09-29 | Boston | Intimidation | Anti-Jewish | 1 | Not Applicable | Received |
+
+The Anti-Defamation League's Boston office reported that a man whose social media posts are antisemitic sent threatening Instagram messages targeting its staff, telling a director that her family's "eternal agony in hell just got 10 feet" and signing off "hatefully, your worst nightmare."
 
 ### `2025_10_MA0130100_252083881_INC`
 
@@ -782,17 +804,21 @@ A woman reported that a man blocked her path on the sidewalk next to CVS on Alex
 | --- | --- | --- | --- | --- | --- | --- |
 | 2025-10-12 | Boston | Destruction/Damage/Vandalism of Property | Anti-Other Religion | 1 | Not Applicable |  |
 
-### `2025_10_MA0130100_262003426_INC`
+### [`2025_10_MA0130100_262003426_INC`](https://drive.google.com/file/d/1Yv6GNdhuMQaW_wCErTQjg_fZxW_Tyldp/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-10-17 | Boston | Intimidation | Anti-Jewish | 1 | Not Applicable |  |
+| 2025-10-17 | Boston | Intimidation | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2025_10_MA0130100_252089963_INC`
+A couple reported receiving threatening text messages calling them "Kikes" and warning, "I'd be a lot more careful where you take that baby for a stroll," with the sender indicating they knew the couple's address.
+
+### [`2025_10_MA0130100_252089963_INC`](https://drive.google.com/file/d/1LzYU9kZLv-mMwfSUjDbb0katnBRAp8C1/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-10-20 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2025-10-20 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+A glass panel of the New England Holocaust Memorial was found damaged, possibly by a brick found nearby.
 
 ### `2025_10_MA0130100_252088978_INC`
 
@@ -842,11 +868,13 @@ A woman reported that a man blocked her path on the sidewalk next to CVS on Alex
 | --- | --- | --- | --- | --- | --- | --- |
 | 2025-11-02 | Boston | Destruction/Damage/Vandalism of Property | Anti-Black or African American | 1 | Not Applicable |  |
 
-### `2025_11_MA0130100_252094772_INC`
+### [`2025_11_MA0130100_252094772_INC`](https://drive.google.com/file/d/1yKYu6oaQDfGrfGplj0G5PoLVof8zYv6f/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-11-07 | Boston | Simple Assault | Anti-Jewish | 1 | Not Applicable |  |
+| 2025-11-07 | Boston | Simple Assault | Anti-Jewish | 1 | Not Applicable | Received |
+
+A man reported that a stranger assaulted him, injuring his eyebrow, in the restroom line at Loco Taqueria and Oyster Bar after a conversation about religion in which he said, "It's a tough time to be a Jew right now."
 
 ### `2025_11_MA0130100_252096333_INC`
 
@@ -872,11 +900,13 @@ A woman reported that a man blocked her path on the sidewalk next to CVS on Alex
 | --- | --- | --- | --- | --- | --- | --- |
 | 2025-11-19 | Boston | Simple Assault | Anti-Black or African American | 1 | Not Applicable |  |
 
-### `2025_11_MA0130100_252100385_INC`
+### [`2025_11_MA0130100_252100385_INC`](https://drive.google.com/file/d/1qh1BCt6zeeeKI0w1xwWLb_G_j5eDXhqs/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-11-26 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2025-11-26 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+A faded "Free Palestine" sticker was found on an electrical box on the grounds of the New England Holocaust Memorial.
 
 ### `2025_11_MA0130100_262010257_INC`
 
@@ -896,23 +926,29 @@ A woman reported that a man blocked her path on the sidewalk next to CVS on Alex
 | --- | --- | --- | --- | --- | --- | --- |
 | 2025-12-03 | Boston | Simple Assault | Anti-Transgender | 1 | Not Applicable |  |
 
-### `2025_12_MA0130100_252102694_INC`
+### [`2025_12_MA0130100_252102694_INC`](https://drive.google.com/file/d/1Iu0CqTVkzBdf3_QutlwcVuxTPXKykzKM/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-12-04 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2025-12-04 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2025_12_MA0130100_252104197_INC`
+Someone wrote "Fuck Israel" above a Star of David in blue on a trash can at the New England Holocaust Memorial.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2025-12-09 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish; Anti-Gay (Male) | 1 | Not Applicable |  |
-
-### `2025_12_MA0130100_252107550_INC`
+### [`2025_12_MA0130100_252104197_INC`](https://drive.google.com/file/d/1g4g9MKXGOX0s7669yy1ye4iMzylShkF2/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-12-21 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2025-12-09 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish; Anti-Gay (Male) | 1 | Not Applicable | Received |
+
+Someone wrote "kill the zionisis" and "kill the Jews & fags" in pencil on a stall wall in the second-floor boys' bathroom at Boston Collegiate Charter School.
+
+### [`2025_12_MA0130100_252107550_INC`](https://drive.google.com/file/d/1F_jH9JM2nTVwIm5Wg20FS540qlPvjqrs/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2025-12-21 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+Security at the New England Holocaust Memorial reported that a man picked up a rock and threw it at the memorial, damaging its glass.
 
 ### `2025_12_MA0130100_252108107_INC`
 
