@@ -528,215 +528,285 @@ A resident reported that two "We Support Israel" lawn signs were stolen from his
 | --- | --- | --- | --- | --- | --- | --- |
 | 2024-11-26 | Newburyport | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
 
-### `2024_01_MA0093300_24000183_INC`
+### [`2024_01_MA0093300_24000183_INC`](https://drive.google.com/file/d/1mNpeUE_2o5D6eFNOgrQtcxFu86vyAVPC/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-01-03 | Newton | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-01-03 | Newton | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2024_01_MA0093300_24000784_INC`
+Students found a swastika written on a cafeteria wall at Newton South High School.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2024-01-08 | Newton | All Other Larceny | Anti-Jewish | 1 | Not Applicable |  |
-
-### `2024_02_MA0093300_24006411_INC`
+### [`2024_01_MA0093300_24000784_INC`](https://drive.google.com/file/d/1p0TmoU1MxmAA0gGvvOV9YdhUx7zxuNhS/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-02-27 | Newton | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-01-08 | Newton | All Other Larceny | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2024_03_MA0093300_24007348_INC`
+A resident reported that his "I Stand With Israel" sign was stolen overnight, the only sign taken in the neighborhood.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2024-03-06 | Newton | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
-
-### `2024_03_MA0093300_24007395_INC`
+### [`2024_02_MA0093300_24006411_INC`](https://drive.google.com/file/d/19zMpx8DfC0N-XBrLd91EYkZv2WEjc4q6/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-03-07 | Newton | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-02-27 | Newton | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2024_03_MA0093300_24007415_INC`
+Red paint was splashed across the face of a resident's "We Stand With Israel" lawn sign.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2024-03-07 | Newton | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
-
-### `2024_03_MA0093300_24007907_INC`
+### [`2024_03_MA0093300_24007348_INC`](https://drive.google.com/file/d/1CH4LYTnITEv8crdj9nwqSLPo09XmeYnX/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-03-11 | Newton | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-03-06 | Newton | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2024_03_MA0093300_24008061_INC`
+A resident reported that someone got out of a red SUV and stuck a "Bombing Kids Is Not Self-Defense" sticker on his "We Stand With Israel" lawn sign, the same sign that had been splashed with red paint the week before.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2024-03-12 | Newton | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
-
-### `2024_03_MA0093300_24008563_INC`
+### [`2024_03_MA0093300_24007395_INC`](https://drive.google.com/file/d/12ydIhKAZFLehI5uvk16ylNP44SNB3tx3/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-03-17 | Newton | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-03-07 | Newton | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2024_03_MA0093300_24009749_INC`
+Someone covered the Jewish star on a resident's pro-Israel yard sign, which stood almost against the house by the front door, with a "bombing kids is not self defense" sticker.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2024-03-27 | Newton | All Other Larceny | Anti-Jewish | 1 | Not Applicable |  |
-
-### `2024_03_MA0093300_24009784_INC`
+### [`2024_03_MA0093300_24007415_INC`](https://drive.google.com/file/d/1pKFKXqeRjeiEDqzGfBqXjyMW0wEv0z7Z/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-03-27 | Newton | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-03-07 | Newton | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2024_04_MA0093300_24010349_INC`
+A "bombing kids is not self defense" sticker was stuck on a "We Stand With Israel" lawn sign at a Centre Street home, one of several signs in the area hit with the same sticker.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2024-04-01 | Newton | All Other Larceny | Anti-Jewish | 1 | Not Applicable |  |
-
-### `2024_04_MA0093300_24011413_INC`
+### [`2024_03_MA0093300_24007907_INC`](https://drive.google.com/file/d/18xN1R9AI7GgLEG6tthQ3UCBf4yCSdh-a/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-04-10 | Newton | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-03-11 | Newton | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2024_04_MA0093300_24011502_INC`
+A "bombing kids is not self defense" sticker was stuck on a resident's pro-Israel yard sign, which had been stolen once before.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2024-04-11 | Newton | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
-
-### `2024_04_MA0093300_24011653_INC`
+### [`2024_03_MA0093300_24008061_INC`](https://drive.google.com/file/d/1HDuY6VVu4SBZ0xqtg6SLzRo9hJgOq8R6/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-04-12 | Newton | All Other Larceny | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-03-12 | Newton | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2024_04_MA0093300_24011698_INC`
+A rock was thrown through the glass of a home's side door, just above a "Boston Strong. Israel Strong." sign.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2024-04-12 | Newton | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
-
-### `2024_04_MA0093300_24013653_INC`
+### [`2024_03_MA0093300_24008563_INC`](https://drive.google.com/file/d/1TV_R1Vpbdkd8D2TXmotvskCFs__dmCzn/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-04-30 | Newton | Aggravated Assault | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-03-17 | Newton | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2024_05_MA0093300_24014574_INC`
+Lawn signs showing the pictures and names of Israelis under the word "KIDNAPPED" were spray-painted in black with "Free Gaza," some were torn down, and the house number sign was also spray-painted.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2024-05-08 | Newton | All Other Larceny | Anti-Jewish | 1 | Not Applicable |  |
-
-### `2024_05_MA0093300_24016195_INC`
+### [`2024_03_MA0093300_24009749_INC`](https://drive.google.com/file/d/1uDDQ4_dSBtPg-4kz-mPb3bPjoeLPawnV/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-05-21 | Newton | False Pretenses/Swindle/Confidence Game \| Destruction/Damage/Vandalism of Property | Anti-Jewish \| Anti-Jewish | 1 | Not Applicable |  |
+| 2024-03-27 | Newton | All Other Larceny | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2024_05_MA0093300_24016326_INC`
+A resident reported that her combined USA/Israel flag, hung on her fence facing Route 9, was stolen, with the rope apparently cut with a knife.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2024-05-22 | Newton | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
-
-### `2024_05_MA0093300_24016684_INC`
+### [`2024_03_MA0093300_24009784_INC`](https://drive.google.com/file/d/1iFY8cQzq5FP0WR9mOY9nRMH7Hf3lvp7M/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-05-25 | Newton | All Other Larceny | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-03-27 | Newton | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2024_05_MA0093300_24017379_INC`
+A swastika was painted in red on the parking lot of Ward Elementary School.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2024-05-31 | Newton | All Other Larceny | Anti-Jewish | 1 | Not Applicable |  |
-
-### `2024_06_MA0093300_24017583_INC`
+### [`2024_04_MA0093300_24010349_INC`](https://drive.google.com/file/d/1nxT7mEdes6VDl51TzPnV_t8yM-ZDqOpZ/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-06-02 | Newton | All Other Larceny | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-04-01 | Newton | All Other Larceny | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2024_06_MA0093300_24020480_INC`
+A resident's "I Stand With Israel" lawn sign was stolen from his yard.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2024-06-24 | Newton | Intimidation | Anti-Jewish | 1 | Not Applicable |  |
-
-### `2024_07_MA0093300_24021927_INC`
+### [`2024_04_MA0093300_24011413_INC`](https://drive.google.com/file/d/1y2yWnowO5C0efeuvhYdVoTyBEaUn5CfF/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-07-03 | Newton | All Other Larceny | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-04-10 | Newton | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2024_07_MA0093300_24022259_INC`
+A resident's "Stand Against Antisemitism" lawn sign was smeared with a red-orange sticky substance, which was also found on the front and back siding of the house.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2024-07-06 | Newton | All Other Larceny | Anti-Jewish | 1 | Not Applicable |  |
-
-### `2024_07_MA0093300_24024507_INC`
+### [`2024_04_MA0093300_24011502_INC`](https://drive.google.com/file/d/1J77SgYa-I38uFFNKCdrezLyehxRixwuE/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-07-24 | Newton | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-04-11 | Newton | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2024_08_MA0093300_24028507_INC`
+A priority mail sticker reading "Israel is a Terrorist State," handwritten in Sharpie, was stuck on a street light post at Commonwealth Avenue and Hammondswood Road.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2024-08-27 | Newton | All Other Larceny | Anti-Jewish | 1 | Not Applicable |  |
-
-### `2024_08_MA0093300_24028579_INC`
+### [`2024_04_MA0093300_24011653_INC`](https://drive.google.com/file/d/19Wc6qfgiUuUGyuk5uuw1MKqMHWto8b9X/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-08-27 | Newton | All Other Larceny | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-04-12 | Newton | All Other Larceny | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2024_09_MA0093300_24029389_INC`
+A resident's "I Stand With Israel" sign was stolen from the grass strip in front of his house, the second time that week the same type of sign had been taken.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2024-09-04 | Newton | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
-
-### `2024_09_MA0093300_24031265_INC`
+### [`2024_04_MA0093300_24011698_INC`](https://drive.google.com/file/d/12keoqqOtw7KyUZr2L0OqsAU45Hwiwp6h/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-09-19 | Newton | All Other Larceny | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-04-12 | Newton | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2024_09_MA0093300_24031459_INC`
+A resident's blueribbons.life lawn sign was knocked down and its stand broken in half, a small Israeli flag beside it was snapped in half, and a small American flag was taken.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2024-09-20 | Newton | All Other Larceny | Anti-Jewish | 1 | Not Applicable |  |
-
-### `2024_10_MA0093300_24034627_INC`
+### [`2024_04_MA0093300_24013653_INC`](https://drive.google.com/file/d/14y4aLmFjagOKNWDy39Edul-LxBSTOh-s/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-10-16 | Newton | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-04-30 | Newton | Aggravated Assault | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2024_10_MA0093300_24036203_INC`
+Two boys wearing yarmulkes reported that a white SUV flying a Palestinian flag sped by and swerved at them, then reversed after them as they ran, and the driver later told police he had wanted to "intimidate" them.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2024-10-28 | Newton | All Other Larceny | Anti-Jewish | 1 | Not Applicable |  |
-
-### `2024_11_MA0093300_24036987_INC`
+### [`2024_05_MA0093300_24014574_INC`](https://drive.google.com/file/d/1qLz334E6XzdsHHHkcBmy1UHMLh5culYb/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-11-03 | Newton | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-05-08 | Newton | All Other Larceny | Anti-Jewish | 1 | Not Applicable | Received |
+
+A resident reported that a witness saw two women with their faces fully covered take five Israeli hostage signs and five blue-and-white "Stay with Us" signs from in front of the house, the second time signs had been stolen from the property.
+
+### [`2024_05_MA0093300_24016195_INC`](https://drive.google.com/file/d/1JiO8p6fDdtYA1KTbX-9XOasUpaHkIQdb/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2024-05-21 | Newton | False Pretenses/Swindle/Confidence Game \| Destruction/Damage/Vandalism of Property | Anti-Jewish \| Anti-Jewish | 1 | Not Applicable | Received |
+
+A man on a scooter tore down and bagged blue ribbons supporting Israel tied to trees along the Jewish Community Center's stone wall on Nahanton Street, then told police that Zionists were "basically Nazis" and that such opinions "deserved to be silenced."
+
+### [`2024_05_MA0093300_24016326_INC`](https://drive.google.com/file/d/13jtP3vTqQUJQaBHuTzjOF3eaFI0_3236/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2024-05-22 | Newton | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+Pro-Palestine stickers were placed on three pro-Israel signs in a resident's front yard, two reading "We stand with Israel" and one a "Kidnapped" sign.
+
+### [`2024_05_MA0093300_24016684_INC`](https://drive.google.com/file/d/1Y7PobUPtmKE88eHNRf_ASXUF5dnI05F8/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2024-05-25 | Newton | All Other Larceny | Anti-Jewish | 1 | Not Applicable | Received |
+
+A resident reported that a man on a moped walked onto his property, stole an Israeli hostage sign and two Israel support signs, and crumpled two other signs.
+
+### [`2024_05_MA0093300_24017379_INC`](https://drive.google.com/file/d/1krmZUibboBFBhn3jtQJNCCGAaDZsv28Z/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2024-05-31 | Newton | All Other Larceny | Anti-Jewish | 1 | Not Applicable | Received |
+
+A resident's "I stand with Israel" and "We stand against hate and antisemitism" lawn signs were stolen, one later found ripped up in a trash barrel, and the woman who admitted taking them said "there wasn't enough pro-Palestinian support in Newton."
+
+### [`2024_06_MA0093300_24017583_INC`](https://drive.google.com/file/d/1esG6cjKwmu3r5FIneOB2rztSBcKD502Q/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2024-06-02 | Newton | All Other Larceny | Anti-Jewish | 1 | Not Applicable | Received |
+
+A resident's "Stand Against Antisemitism" yard sign was stolen from the corner of her lawn.
+
+### [`2024_06_MA0093300_24020480_INC`](https://drive.google.com/file/d/10KCiv8bMfLX9QOK-vK7-Q84a5heYLaj5/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2024-06-24 | Newton | Intimidation | Anti-Jewish | 1 | Not Applicable | Received |
+
+Temple Reyim received an email "in the name of Palestine" claiming explosives were hidden in its library and cafeteria and threatening to go "guns blazing inside this kike dormitory," forcing an evacuation.
+
+### [`2024_07_MA0093300_24021927_INC`](https://drive.google.com/file/d/1b5GeNCWBy_zcw9HqOLM0t3YJ4RkKXjXC/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2024-07-03 | Newton | All Other Larceny | Anti-Jewish | 1 | Not Applicable | Received |
+
+A family's "We stand with Israel" and "Until they all return" lawn signs were stolen, and one was found in a neighbor's trash barrel.
+
+### [`2024_07_MA0093300_24022259_INC`](https://drive.google.com/file/d/1Ilnk57JUrLetJQ6dsxi4IWqlV93Z0yEl/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2024-07-06 | Newton | All Other Larceny | Anti-Jewish | 1 | Not Applicable | Received |
+
+A resident reported that a neighbor saw someone take his "We Stand With Israel" lawn sign, which had been defaced before, though the sign was later found undamaged on the property.
+
+### [`2024_07_MA0093300_24024507_INC`](https://drive.google.com/file/d/1i0PhnzVBCckm7MSu9MYhg85TxGMX8jjI/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2024-07-24 | Newton | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+Two "Stand with Israel" lawn signs were bent and partly pulled from the ground while a third, non-religious sign on the same lawn was left alone, and the resident reported similar past incidents.
+
+### [`2024_08_MA0093300_24028507_INC`](https://drive.google.com/file/d/1JM1BPfmzaDE8AVx8OPJBK9PM6k5FJN2m/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2024-08-27 | Newton | All Other Larceny | Anti-Jewish | 1 | Not Applicable | Received |
+
+A resident's "I stand with Israel" lawn sign, topped with a small US flag, was stolen.
+
+### [`2024_08_MA0093300_24028579_INC`](https://drive.google.com/file/d/1FwM7XCh7NKMDHknU3QtCT9Y6u7XSavZN/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2024-08-27 | Newton | All Other Larceny | Anti-Jewish | 1 | Not Applicable | Received |
+
+Three "We Stand with Israel" signs were stolen from a resident's front yard.
+
+### [`2024_09_MA0093300_24029389_INC`](https://drive.google.com/file/d/1xeABnrNC3-QfqmBaMRKwzTAVXp1DALRB/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2024-09-04 | Newton | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+Someone stuck "Free Palestine" stickers on the front step railing of Temple Agudath Achon and on a pro-Israel sign by its steps, and the temple's "Under Video Surveillance" sign was cut off its front fence.
+
+### [`2024_09_MA0093300_24031265_INC`](https://drive.google.com/file/d/1rsyz2OqUsuni23Hentx38DGYejqOUJVC/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2024-09-19 | Newton | All Other Larceny | Anti-Jewish | 1 | Not Applicable | Received |
+
+Three "Support Israel" lawn signs were stolen from a family's front yard, the fourth incident involving their signs.
+
+### [`2024_09_MA0093300_24031459_INC`](https://drive.google.com/file/d/1rRAByGDYMO6Kk6yVJgAN7f3vNFPXW625/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2024-09-20 | Newton | All Other Larceny | Anti-Jewish | 1 | Not Applicable | Received |
+
+A resident's "We Stand with Israel" lawn sign was stolen, the second time the household's sign had been taken.
+
+### [`2024_10_MA0093300_24034627_INC`](https://drive.google.com/file/d/1Ae01zdXBrqpMlNXmEwNQHhv4QHUoivCT/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2024-10-16 | Newton | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+Three or four Israel support signs, including one reading "I stand with Israel," were taken from a resident's property, the fifth incident involving signs there.
+
+### [`2024_10_MA0093300_24036203_INC`](https://drive.google.com/file/d/1iSPBB55bvfQZKbTMxmf-9CJfD9ngFFt2/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2024-10-28 | Newton | All Other Larceny | Anti-Jewish | 1 | Not Applicable | Received |
+
+An "I stand with Israel" sign and a "Kidnapped" sign related to the war were stolen from a resident's front yard.
+
+### [`2024_11_MA0093300_24036987_INC`](https://drive.google.com/file/d/11t_7o--EvbpUZulcWP_DOlMdJ4Ug6NMJ/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2024-11-03 | Newton | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+Two lawn signs reading "Until All Hostages Come Home" and "We Stand with Israel" were smeared with a red substance, possibly ketchup.
 
 ### `2024_11_MA0133300_241701_INC`
 
