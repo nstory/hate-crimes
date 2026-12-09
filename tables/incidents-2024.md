@@ -894,23 +894,25 @@ A swastika was etched into the rubber flooring under the slides of the preschool
 
 Starbucks employees reported that a customer yelled that Abraham Lincoln on a $5 bill "was a jew and so isn't your CEO" and that the Starbucks logo "means the star of David and money, and Jews love both of them," then defecated on the men's bathroom floor and flooded the toilet.
 
-### `2024_06_MA0053100_24037729_INC`
+### [`2024_06_MA0053100_24037729_INC`](https://drive.google.com/file/d/1Zm9xCxB5MN9gYHzR1h_FBFXXfesaJwow/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-06-06 | Swampscott | Destruction/Damage/Vandalism of Property | Anti-Black or African American; Anti-Jewish | 1 | Not Applicable |  |
+| 2024-06-06 | Swampscott | Destruction/Damage/Vandalism of Property | Anti-Black or African American; Anti-Jewish | 1 | Not Applicable | Received |
+
+A swastika and the word "nigger" were written in white chalk on a stone water fountain at the entrance to the public park next to Preston Beach.
 
 ### `2024_06_MA0053100_24037953_INC`
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-06-07 | Swampscott | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-06-07 | Swampscott | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Denied |
 
 ### `2024_06_MA0053100_24039104_INC`
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-06-11 | Swampscott | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-06-11 | Swampscott | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Denied |
 
 ### `2024_04_MA0040600_2024002068_INC`
 
