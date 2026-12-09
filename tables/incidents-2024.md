@@ -522,11 +522,13 @@ A resident reported that two "We Support Israel" lawn signs were stolen from his
 | --- | --- | --- | --- | --- | --- | --- |
 | 2024-11-21 | Natick | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
 
-### `2024_11_MA0052300_24-828-OF_INC`
+### [`2024_11_MA0052300_24-828-OF_INC`](https://drive.google.com/file/d/1tirXiJbLQPxKdX9xo3dGALftwSUZndGk/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-11-26 | Newburyport | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-11-26 | Newburyport | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+A handwritten "FUCK ISRAEL" sticker was placed on a stop sign across the street from Ahavis Achim Synagogue, in clear view of its front door; no other stickers were found nearby.
 
 ### [`2024_01_MA0093300_24000183_INC`](https://drive.google.com/file/d/1mNpeUE_2o5D6eFNOgrQtcxFu86vyAVPC/view)
 

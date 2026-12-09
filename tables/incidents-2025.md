@@ -110,23 +110,27 @@ A neighbor reported what looked like a partly wiped-away swastika on an apartmen
 | --- | --- | --- | --- | --- | --- | --- |
 | 2025-09-26 | Ayer | Intimidation | Anti-Black or African American | 1 | Not Applicable |  |
 
-### `2025_03_MA0010100_25-539-OF_INC`
+### [`2025_03_MA0010100_25-539-OF_INC`](https://drive.google.com/file/d/1Y4m2T1fLK2mMOqy3fDwvDyNMQHdXOsEx/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-03-25 | Barnstable | Simple Assault | Anti-Other Race/Ethnicity/Ancestry; Anti-Gay (Male) | 1 | Not Applicable |  |
+| 2025-03-25 | Barnstable | Simple Assault | Anti-Other Race/Ethnicity/Ancestry; Anti-Gay (Male) | 1 | Not Applicable | Received |
+
+A Mobil service center employee in Hyannis reported that a customer called him a "FAGGOT" and then an "immigrant," and returned to ram into him with his chest and face.
 
 ### `2025_05_MA0010100_25-856-OF_INC`
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-05-14 | Barnstable | Simple Assault | Anti-Gay (Male) | 2 | Not Applicable |  |
+| 2025-05-14 | Barnstable | Simple Assault | Anti-Gay (Male) | 2 | Not Applicable | Denied |
 
-### `2025_09_MA0010100_25-1680-OF_INC`
+### [`2025_09_MA0010100_25-1680-OF_INC`](https://drive.google.com/file/d/1yJnnddIMMW8USQ6BlCo3-4QUhlpllm87/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-09-04 | Barnstable | Intimidation | Anti-Black or African American | 1 | Not Applicable |  |
+| 2025-09-04 | Barnstable | Intimidation | Anti-Black or African American | 1 | Not Applicable | Received |
+
+A Black woman reported that her white neighbor in a shared Hyannis duplex called her a "Nigger Bitch" and threatened to shoot her during a dispute in which a knife was also allegedly brandished.
 
 ### [`2025_01_MA0090700_25000335_INC`](https://drive.google.com/file/d/16iE_2SOvg8jeG3FNr7TMJjdf3W1Luoa7/view)
 
