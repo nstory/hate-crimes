@@ -484,47 +484,61 @@ A resident reported that two "We Support Israel" lawn signs were stolen from his
 | --- | --- | --- | --- | --- | --- | --- |
 | 2024-05-16 | Medford | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
 
-### `2024_01_MA0093200_24-47-OF_INC`
+### [`2024_01_MA0093200_24-47-OF_INC`](https://drive.google.com/file/d/1WTXqWHdkD7k6zhpZsILiSlBLJO-wsB8c/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-01-11 | Natick | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-01-11 | Natick | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2024_03_MA0093200_24-321-OF_INC`
+A sticker of an Israeli flag crossed out with a red "no" symbol was placed on the attendant's booth at the U.S. Petroleum gas station on East Central Street.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2024-03-01 | Natick | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
-
-### `2024_04_MA0093200_24-535-OF_INC`
+### [`2024_03_MA0093200_24-321-OF_INC`](https://drive.google.com/file/d/1DTkfWfry9bcJTl0Vlvjyh7cCB1umv7OI/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-04-16 | Natick | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-03-01 | Natick | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2024_06_MA0093200_24-795-OF_INC`
+A swastika was drawn in pencil on a wall in a hallway between the Dining Hall and the NorthStar Wing at Natick High School.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2024-06-04 | Natick | All Other Larceny | Anti-Jewish | 1 | Not Applicable |  |
-
-### `2024_11_MA0093200_24-1582-OF_INC`
+### [`2024_04_MA0093200_24-535-OF_INC`](https://drive.google.com/file/d/1F3YQevZYQW6PcjTEAMt5DNsMFXejYs-A/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-11-05 | Natick | All Other Larceny | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-04-16 | Natick | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2024_11_MA0093200_24-1631-OF_INC`
+Someone used a black marker to cross out "Israel" on a resident's "We Stand with Israel" lawn sign bearing a Star of David and wrote "Genocide" underneath.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2024-11-15 | Natick | All Other Larceny | Anti-Jewish | 1 | Not Applicable |  |
-
-### `2024_11_MA0093200_24-1641-OF_INC`
+### [`2024_06_MA0093200_24-795-OF_INC`](https://drive.google.com/file/d/1rpSvoKvv6ITOsF2019P22GvBzCB2HJcb/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-11-21 | Natick | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-06-04 | Natick | All Other Larceny | Anti-Jewish | 1 | Not Applicable | Received |
+
+A resident reported that his new "We Stand with Israel" lawn sign was stolen, a few months after his previous one was stolen and thrown into a nearby brook.
+
+### [`2024_11_MA0093200_24-1582-OF_INC`](https://drive.google.com/file/d/1oKccYG06dMN-8Chib_50_mKzL12OOJ_K/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2024-11-05 | Natick | All Other Larceny | Anti-Jewish | 1 | Not Applicable | Received |
+
+A resident's "We Stand with Israel" yard sign was stolen, the same sign that had earlier been defaced with the word "Genocide."
+
+### [`2024_11_MA0093200_24-1631-OF_INC`](https://drive.google.com/file/d/1tpAOoi12ZMmwMzdlDnHl2d4l_tPGWEt8/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2024-11-15 | Natick | All Other Larceny | Anti-Jewish | 1 | Not Applicable | Received |
+
+A man was recorded on a home security camera stealing a resident's "We Stand with Israel" yard sign, after the resident's signs had been stolen or defaced several times before.
+
+### [`2024_11_MA0093200_24-1641-OF_INC`](https://drive.google.com/file/d/1qhoibDZiGzqOGRQhm9sLeNaerpf7kYxX/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2024-11-21 | Natick | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+A resident reported that his lawn sign showing pictures of Israeli kidnapping victims under the word "Kidnapped" was turned sideways overnight, breaking one of its metal stakes.
 
 ### [`2024_11_MA0052300_24-828-OF_INC`](https://drive.google.com/file/d/1tirXiJbLQPxKdX9xo3dGALftwSUZndGk/view)
 
@@ -944,17 +958,21 @@ A swastika and the word "nigger" were written in white chalk on a stone water fo
 | --- | --- | --- | --- | --- | --- | --- |
 | 2024-04-01 | University of Massachusetts: | Simple Assault | Anti-Jewish | 1 | Not Applicable |  |
 
-### `2024_10_MA0145200_24-287-AR_INC`
+### [`2024_10_MA0145200_24-287-AR_INC`](https://drive.google.com/file/d/13MAujN1w4y5ny_v47ayawAfOvMmJhlKP/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-10-02 | Uxbridge | Intimidation | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-10-02 | Uxbridge | Intimidation | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2024_10_MA0145200_24-298-AR_INC`
+A resident of a 55+ community reported that a neighbor, overhearing him talk on the phone about the Middle East, twice called him a "Jewish piece of shit" and said "if you step on my driveway I will shoot and kill you."
+
+### [`2024_10_MA0145200_24-298-AR_INC`](https://drive.google.com/file/d/1etyUq4NN4RpvZBq0h6B7IkhRSKTCYanr/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-10-16 | Uxbridge | Intimidation \| Weapon Law Violations | Anti-Jewish \| - | 1 | Not Applicable |  |
+| 2024-10-16 | Uxbridge | Intimidation \| Weapon Law Violations | Anti-Jewish \| - | 1 | Not Applicable | Received |
+
+A resident reported that a neighbor who had earlier called him a "Jewish piece of shit" and threatened to shoot him held up his fingers in the shape of a gun and said "bang" as the resident walked past the neighbor's house.
 
 ### [`2024_03_MA0094700_24007485_INC`](https://drive.google.com/file/d/1CfC42AMEs7VyvIE-T738vuO5pwbwQyST/view)
 

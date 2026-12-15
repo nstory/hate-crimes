@@ -212,9 +212,9 @@ Progress:
 
 | Status | All Incidents | Antisemitic Incidents |
 | :--- | ---: | ---: |
-| Received | 69 | 69 |
+| Received | 78 | 78 |
 | Denied | 4 | 4 |
-| In Progress | 69 | 69 |
+| In Progress | 60 | 60 |
 | **Total** | **142** | **142** |
 
 <!-- /progress2024 -->
