@@ -1416,7 +1416,7 @@ A porta potty at Gonzales Field was spray-painted in red with a swastika under t
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-07-02 | Division of Law Enforcement | Destruction/Damage/Vandalism of Property | Anti-Black or African American; Anti-Jewish | 1 | Not Applicable |  |
+| 2025-07-02 | Division of Law Enforcement | Destruction/Damage/Vandalism of Property | Anti-Black or African American; Anti-Jewish | 1 | Not Applicable | Denied |
 
 ### `2025_05_MA0120500_25-307-OF_INC`
 
