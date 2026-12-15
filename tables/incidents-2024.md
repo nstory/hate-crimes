@@ -828,23 +828,29 @@ Two lawn signs reading "Until All Hostages Come Home" and "We Stand with Israel"
 
 A swastika was drawn on the inside of the restroom door at Liz's Place.
 
-### `2024_03_MA0130400_24-16320-OF_INC`
+### [`2024_03_MA0130400_24-16320-OF_INC`](https://drive.google.com/file/d/1VUNzJeIG2BxU1CPm1B-ikFZmIcNA6PKW/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-03-24 | Revere | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-03-24 | Revere | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2024_04_MA0130400_24-19381-OF_INC`
+"Fuck the Jews" was spray-painted in red on the front of the Bosniak Society mosque, a former synagogue, and had been covered over with white paint that rain later washed away.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2024-04-08 | Revere | Destruction/Damage/Vandalism of Property | Anti-Black or African American; Anti-Jewish | 1 | Not Applicable |  |
-
-### `2024_11_MA0130400_24-68794-OF_INC`
+### [`2024_04_MA0130400_24-19381-OF_INC`](https://drive.google.com/file/d/1qP95zwedCFT5HcoJucIT3arPTJi63tE7/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-11-22 | Revere | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-04-08 | Revere | Destruction/Damage/Vandalism of Property | Anti-Black or African American; Anti-Jewish | 1 | Not Applicable | Received |
+
+Police were called to assist the school department at Revere High School; the released record is only a dispatch log with no description of the incident.
+
+### [`2024_11_MA0130400_24-68794-OF_INC`](https://drive.google.com/file/d/1BgC27Rs8v4dpi7Ejo-n7TGHteka6rhOc/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2024-11-22 | Revere | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+A black swastika was spray-painted on a residential garage door.
 
 ### `2024_06_MA0052800_2400017703_INC`
 
