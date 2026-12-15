@@ -2356,125 +2356,165 @@ Someone wrote "NIGGERS LOL" in red on a wall in a fourth-floor stairwell of Peab
 | --- | --- | --- | --- | --- | --- | --- |
 | 2025-04-01 | Smith College | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
 
-### `2025_01_MA0093900_25001148_INC`
+### [`2025_01_MA0093900_25001148_INC`](https://drive.google.com/file/d/12LKNYHcXKWIE_itsgYCyZ_oq3M23BeUv/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-01-07 | Somerville | Simple Assault \| Destruction/Damage/Vandalism of Property | Anti-Hispanic or Latino \| Anti-Hispanic or Latino | 2 | Not Applicable |  |
+| 2025-01-07 | Somerville | Simple Assault \| Destruction/Damage/Vandalism of Property | Anti-Hispanic or Latino \| Anti-Hispanic or Latino | 2 | Not Applicable | Received |
 
-### `2025_01_MA0093900_25003966_INC`
+A driver reported that a man and woman in another car called him a "spic" and yelled "meet me at whole foods i'll stab you spic im a veteran," then threw bottles at his car in the Whole Foods parking lot and grabbed him.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2025-01-22 | Somerville | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
-
-### `2025_02_MA0093900_25006259_INC`
+### [`2025_01_MA0093900_25003966_INC`](https://drive.google.com/file/d/1idhDDaH0cihgO2RK3I3IIaX5Wr5Mrh6Z/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-02-03 | Somerville | Aggravated Assault | Anti-Other Race/Ethnicity/Ancestry | 1 | Not Applicable |  |
+| 2025-01-22 | Somerville | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2025_02_MA0093900_25006283_INC`
+"INTIFADA" was written in black marker on a reflector on a utility pole along Tufts University property on Packard Avenue.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2025-02-03 | Somerville | Intimidation | Anti-Hispanic or Latino | 1 | Not Applicable |  |
-
-### `2025_02_MA0093900_25008353_INC`
+### [`2025_02_MA0093900_25006259_INC`](https://drive.google.com/file/d/1FCMQuY6G0VgX2SJ-Fcfe4-WgccLBAKji/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-02-13 | Somerville | Intimidation \| Destruction/Damage/Vandalism of Property | Anti-Other Race/Ethnicity/Ancestry \| Anti-Other Religion | 1 | Not Applicable |  |
+| 2025-02-03 | Somerville | Aggravated Assault | Anti-Other Race/Ethnicity/Ancestry | 1 | Not Applicable | Received |
 
-### `2025_02_MA0093900_25008776_INC`
+A man reported that, after he questioned someone scratching an ad display with a knife near the MBTA station on Foley Street, that person used slurs and racist comments, said the man was on a work visa and that President Trump would take care of him, and pointed the knife at him.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2025-02-16 | Somerville | Aggravated Assault \| Simple Assault | Anti-Hispanic or Latino \| - | 1 | Not Applicable |  |
-
-### `2025_03_MA0093900_25011733_INC`
+### [`2025_02_MA0093900_25006283_INC`](https://drive.google.com/file/d/1NY826Rj-kKNawyOz1SJDW2I1BfrYfMA3/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-03-03 | Somerville | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2025-02-03 | Somerville | Intimidation | Anti-Hispanic or Latino | 1 | Not Applicable | Received |
 
-### `2025_03_MA0093900_25012301_INC`
+A man reported that a neighbor told him to "go back where you came from," called him a "cono" and threatened to damage his car if he parked near the neighbor's house.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2025-03-06 | Somerville | Destruction/Damage/Vandalism of Property | Anti-Black or African American | 1 | Not Applicable |  |
-
-### `2025_03_MA0093900_25013822_INC`
+### [`2025_02_MA0093900_25008353_INC`](https://drive.google.com/file/d/1Cim1w9m99oXFBJgqdIUhieL4a1Q2eCQJ/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-03-13 | Somerville | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2025-02-13 | Somerville | Intimidation \| Destruction/Damage/Vandalism of Property | Anti-Other Race/Ethnicity/Ancestry \| Anti-Other Religion | 1 | Not Applicable | Received |
 
-### `2025_03_MA0093900_25015014_INC`
+A swastika and an "X" were keyed into the hood of a resident's car parked on Charlestown Street, the second time her car had been vandalized there.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2025-03-19 | Somerville | Aggravated Assault | Anti-Black or African American | 1 | Not Applicable |  |
-
-### `2025_03_MA0093900_25015545_INC`
+### [`2025_02_MA0093900_25008776_INC`](https://drive.google.com/file/d/1oj_6_4hQiaq5rgSjRnHuFWi35zV6-op1/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-03-22 | Somerville | Destruction/Damage/Vandalism of Property | Anti-Gay (Male) | 1 | Not Applicable |  |
+| 2025-02-16 | Somerville | Aggravated Assault \| Simple Assault | Anti-Hispanic or Latino \| - | 1 | Not Applicable | Received |
 
-### `2025_04_MA0093900_25023442_INC`
+A man shoveling a parking lot on Mystic Avenue reported that a driver punched and kicked him, displayed a handgun and yelled "Are you a piece of shit Mexican" and "I am going to get ICE to come to get you."
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2025-04-29 | Somerville | Aggravated Assault | Anti-Hispanic or Latino | 1 | Not Applicable |  |
-
-### `2025_06_MA0093900_25033068_INC`
+### [`2025_03_MA0093900_25011733_INC`](https://drive.google.com/file/d/1m4ImBPHOrg33l63JnMw9tYhXNbkkZ5FT/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-06-13 | Somerville | Intimidation \| Destruction/Damage/Vandalism of Property | Anti-Jewish; Anti-Gay (Male) \| Anti-Black or African American; Anti-Gay (Male) | 1 | Not Applicable |  |
+| 2025-03-03 | Somerville | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2025_07_MA0093900_25038100_INC`
+"Fuck the Jews," a swastika and a stick figure giving a Hitler salute were drawn on a pole in the lower cafeteria at Somerville High School, with "Jesus is King" on the other side.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2025-07-03 | Somerville | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
-
-### `2025_07_MA0093900_25041319_INC`
+### [`2025_03_MA0093900_25012301_INC`](https://drive.google.com/file/d/1ZbgwJqUwd17Uy1aLHvCZxUG7qY6mKIow/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-07-15 | Somerville | Simple Assault | Anti-White | 1 | Not Applicable |  |
+| 2025-03-06 | Somerville | Destruction/Damage/Vandalism of Property | Anti-Black or African American | 1 | Not Applicable | Received |
 
-### `2025_08_MA0093900_25048759_INC`
+Graffiti calling a named person "a stupid nigger whore" was written on a wall of the third-floor girls' restroom at the Winter Hill School.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2025-08-12 | Somerville | Destruction/Damage/Vandalism of Property | Anti-Jewish | 2 | Not Applicable |  |
-
-### `2025_08_MA0093900_25052936_INC`
+### [`2025_03_MA0093900_25013822_INC`](https://drive.google.com/file/d/1ThpDU3XafTveFadnO8XlApC6F5AwdqM-/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-08-28 | Somerville | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2025-03-13 | Somerville | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2025_09_MA0093900_25055467_INC`
+A swastika was carved into a desk in a 6th-grade classroom at the Healy School.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2025-09-07 | Somerville | Aggravated Assault | Anti-Islamic (Muslim); Anti-Arab | 1 | Not Applicable |  |
-
-### `2025_09_MA0093900_25056517_INC`
+### [`2025_03_MA0093900_25015014_INC`](https://drive.google.com/file/d/1kjLZh27fm-9cKt4inpMKwmZaYN7tCca6/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-09-11 | Somerville | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2025-03-19 | Somerville | Aggravated Assault | Anti-Black or African American | 1 | Not Applicable | Received |
 
-### `2025_09_MA0093900_25057406_INC`
+A man reported that his roommates called him a "monkey" during an argument and one of them threw a kitchen chair at him.
+
+### [`2025_03_MA0093900_25015545_INC`](https://drive.google.com/file/d/1XkUe_fzWvo5d2XQrITbbOREPsFsOdyI_/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-09-15 | Somerville | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2025-03-22 | Somerville | Destruction/Damage/Vandalism of Property | Anti-Gay (Male) | 1 | Not Applicable | Received |
+
+The words "DIE FAG" were spray-painted in yellow on two cars parked on St. James Avenue and Elm Street, among several cars on the street vandalized with yellow spray paint overnight.
+
+### [`2025_04_MA0093900_25023442_INC`](https://drive.google.com/file/d/1cSegKM08TVIVu69Q1RtirD73QaKUvERU/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2025-04-29 | Somerville | Aggravated Assault | Anti-Hispanic or Latino | 1 | Not Applicable | Received |
+
+A worker at Vinny's restaurant on Broadway reported that a customer, upset that her sandwich was made wrong, threw a vase of flowers at her face and yelled at her to "go back to your country."
+
+### [`2025_06_MA0093900_25033068_INC`](https://drive.google.com/file/d/1xJGWxIa8RU9n7_PDy0i4nlPOAn6geixY/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2025-06-13 | Somerville | Intimidation \| Destruction/Damage/Vandalism of Property | Anti-Jewish; Anti-Gay (Male) \| Anti-Black or African American; Anti-Gay (Male) | 1 | Not Applicable | Received |
+
+Graffiti on a concrete support beam of the McGrath Highway pedestrian overpass on Otis Street read "faggots must burn in hell," "Free Palestine!!!" and "Mass shooting in winter hill community innovation school 2026 Nov 1st."
+
+### [`2025_07_MA0093900_25038100_INC`](https://drive.google.com/file/d/1CM1Ta65rGv2ywsTy1lm_e67YGb6xEloM/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2025-07-03 | Somerville | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+Two red swastikas were spray-painted on a house on Bartlett Street, one on the basement door and one on the side of the house.
+
+### [`2025_07_MA0093900_25041319_INC`](https://drive.google.com/file/d/1_LisAWOS1BQHeMv9kIrBrgih-Py4_xpE/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2025-07-15 | Somerville | Simple Assault | Anti-White | 1 | Not Applicable | Received |
+
+A security guard at the Harvard Vanguard building in Davis Square reported that a man yelled profanities and racial slurs at him before the two got into a fight, though witnesses said the guard pushed the man first.
+
+### [`2025_08_MA0093900_25048759_INC`](https://drive.google.com/file/d/12ElgVSHXqzs41CqbrLIR4wB1vaP_Oysz/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2025-08-12 | Somerville | Destruction/Damage/Vandalism of Property | Anti-Jewish | 2 | Not Applicable | Received |
+
+A house on Somerville Avenue displaying several posters of people missing or held captive in the war in Israel was pelted with eggs.
+
+### [`2025_08_MA0093900_25052936_INC`](https://drive.google.com/file/d/1sudUQIy7_FC0lbZH_Hc4hTW9L1D1VceF/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2025-08-28 | Somerville | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+A local official running for re-election reported that someone put a pro-Palestine sticker on one of her campaign signs, which she said targeted her as a well-known Jewish member of the community.
+
+### [`2025_09_MA0093900_25055467_INC`](https://drive.google.com/file/d/1DLqxocp4a8Rx2UojVDBfjScgFmuNNF_V/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2025-09-07 | Somerville | Aggravated Assault | Anti-Islamic (Muslim); Anti-Arab | 1 | Not Applicable | Received |
+
+A Middle Eastern man who walks with a cane reported that another man threw bricks at him and hit him with a stick in Davis Square, one of at least three attacks in which the man called him a "sand nigger" and a "terrorist," told him to go back to his country and not to bring his "Muslim bullshit" here.
+
+### [`2025_09_MA0093900_25056517_INC`](https://drive.google.com/file/d/1D9E_xquNrvKLQSuu14firYMc3yd_pXqB/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2025-09-11 | Somerville | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+A sticker reading "Destroy Zionism Liberate Palestine," with a picture of a child throwing something at a tank, was found on an old pay phone in Davis Square.
+
+### [`2025_09_MA0093900_25057406_INC`](https://drive.google.com/file/d/10mqsOijZEjrkGHB5-DeCEQR1E3y2Ad-D/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2025-09-15 | Somerville | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+"Israel bombs children" was written in red graffiti on stone seating at Prospect Hill Tower.
 
 ### `2025_04_MA0081500_25-229-OF_INC`
 
