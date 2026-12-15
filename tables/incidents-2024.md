@@ -308,17 +308,21 @@ A swastika, plus a second attempt at one, was etched in pencil into a town tree 
 
 Temple Beth David received an emailed bomb threat stating "I placed explosives inside of your Synagogue... You will all die," from the same address as an earlier threat.
 
-### `2024_10_MA0091400_24-28226-OF_INC`
+### [`2024_10_MA0091400_24-28226-OF_INC`](https://drive.google.com/file/d/1InOLKi0sjv4NV38Za7E8DtGizF9Xkmgf/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-10-17 | Concord | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-10-17 | Concord | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2024_11_MA0091400_24-32893-OF_INC`
+A swastika and a penis were drawn in the dust on the windows of a family's car, and the house, where one resident is half-Jewish, was egged around the same time.
+
+### [`2024_11_MA0091400_24-32893-OF_INC`](https://drive.google.com/file/d/1D9FvMi6XttbY7kko1CbaCNLKwTIy7lN9/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-11-30 | Concord | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-11-30 | Concord | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+Someone spray-painted "What about the 45k killed in Palestine" on the sidewalk at Sudbury Road and Main Street.
 
 ### [`2024_02_MA0050500_24002861_INC`](https://drive.google.com/file/d/1JMLsbEyeTDnNhnWX65IKsx7lqahjFetv/view)
 
