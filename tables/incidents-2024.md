@@ -1034,11 +1034,13 @@ Several antisemitic and racist tags, along with repeated threats to kill and rap
 | --- | --- | --- | --- | --- | --- | --- |
 | 2024-08-16 | Westwood | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
 
-### `2024_11_MA0023100_24-202-OF_INC`
+### [`2024_11_MA0023100_24-202-OF_INC`](https://drive.google.com/file/d/1FtK30M0iH-z5-L2kSjIRrlJuMJvI3Yb0/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-11-03 | Williamstown | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-11-03 | Williamstown | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+Someone wrote "Fuck Zionists," "I love Hamas," "Free Palestine" and "Fuck Amerikkka" on a homemade table painted with American and Israeli flags that two Williams College students had left outside near Sage Hall, which they reported had also been flipped over repeatedly and had a leg broken.
 
 ### [`2024_09_MA0095300_0406573_INC`](https://drive.google.com/file/d/1pdg6y5IxrCG5Pd8LJIolVqc3zDdbfBLw/view)
 
