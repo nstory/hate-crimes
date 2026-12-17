@@ -54,119 +54,157 @@ A swastika was drawn in the shared student bathroom off the cafeteria at Belmont
 
 A swastika, plus a second attempt at one, was etched in pencil into a town tree in front of a Jewish family's home on Upland Road.
 
-### `2024_10_MA0050300_24-966-OF_INC`
+### [`2024_10_MA0050300_24-966-OF_INC`](https://drive.google.com/file/d/1sb9qQ76_WZAHTKqfPYPAcVko4Ndl3OqR/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-10-02 | Beverly | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Denied |
+| 2024-10-02 | Beverly | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2024_01_MA0130100_242004476_INC`
+A hand-sized swastika was drawn in black marker on a wall outside a third-floor student lounge in a dorm at Landmark School.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2024-01-17 | Boston | Intimidation | Anti-Jewish | 1 | Not Applicable |  |
-
-### `2024_02_MA0130100_242015786_INC`
+### [`2024_01_MA0130100_242004476_INC`](https://drive.google.com/file/d/1LJKAVqZse4dF_oC3eSTZbt5bqZvBQsVv/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-02-26 | Boston | Intimidation | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-01-17 | Boston | Intimidation | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2024_03_MA0130100_242020387_INC`
+A caller left a voicemail saying "kill all Jews" on the New England Holocaust Memorial phone line monitored by Combined Jewish Philanthropies.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2024-03-12 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
-
-### `2024_04_MA0130100_242029441_INC`
+### [`2024_02_MA0130100_242015786_INC`](https://drive.google.com/file/d/1daXR2mCqh3nxXSBL4ufUR0T3o3XQk7iK/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-04-12 | Boston | Destruction/Damage/Vandalism of Property | Anti-Black or African American; Anti-Jewish | 1 | Not Applicable |  |
+| 2024-02-26 | Boston | Intimidation | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2024_06_MA0130100_242045242_INC`
+The Consulate General of Israel reported that an unknown man had made repeated calls for over a week from a restricted number, saying "I'll come and kill you" and "You are taking money from America, I will kill all Israelis."
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2024-06-03 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Victim Refused to Cooperate |  |
-
-### `2024_06_MA0130100_242047483_INC`
+### [`2024_03_MA0130100_242020387_INC`](https://drive.google.com/file/d/1TzIkYAWCum3C1WA4vosrnph3qWzvJrQ6/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-06-10 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-03-12 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2024_06_MA0130100_242048382_INC`
+Someone wrote "Free Palestine" in permanent marker on a utility box on the grounds of the New England Holocaust Memorial.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2024-06-13 | Boston | Intimidation | Anti-Jewish | 1 | Victim Refused to Cooperate |  |
-
-### `2024_06_MA0130100_242049169_INC`
+### [`2024_04_MA0130100_242029441_INC`](https://drive.google.com/file/d/1g-b7LXbMWHC2_YFxxQq7DBw_NAT3Xelz/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-06-15 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-04-12 | Boston | Destruction/Damage/Vandalism of Property | Anti-Black or African American; Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2024_06_MA0130100_242054688_INC`
+Someone spray-painted "crip blood nigga" and a swastika in red on an electrical box at Tremont Street and Columbus Avenue.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2024-06-30 | Boston | Simple Assault | Anti-Jewish | 1 | Not Applicable |  |
-
-### `2024_07_MA0130100_242059028_INC`
+### [`2024_06_MA0130100_242045242_INC`](https://drive.google.com/file/d/1ieD7Q5OiOphpWOuQZZVJEUL-BfWwiLDR/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-07-17 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-06-03 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Victim Refused to Cooperate | Received |
 
-### `2024_07_MA0130100_242063014_INC`
+A passerby reported that a man used a box cutter to carve a swastika into the side of a condo building on East Sixth Street and yelled "Jew" at him, and said several swastikas had been carved into buildings in the area.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2024-07-27 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
-
-### `2024_08_MA0130100_242069003_INC`
+### [`2024_06_MA0130100_242047483_INC`](https://drive.google.com/file/d/150xkAyFjvnNEgligBnX038ySHgzDoggR/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-08-14 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-06-10 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2024_08_MA0130100_242072146_INC`
+Someone stuck a USPS label reading "From: River" and "To: Sea" on the glass enclosure of the accessibility ramp at Temple Israel.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2024-08-25 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
-
-### `2024_09_MA0130100_242081972_INC`
+### [`2024_06_MA0130100_242048382_INC`](https://drive.google.com/file/d/1zMA84O9G3f1yRXIL2iGkutShSYYo2PZG/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-09-25 | Boston | Simple Assault | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-06-13 | Boston | Intimidation | Anti-Jewish | 1 | Victim Refused to Cooperate | Received |
 
-### `2024_09_MA0130100_242082744_INC`
+A Jewish man reported that during an argument at a gas station a man threatened to shoot him after learning he was Jewish and said "that's where all the Jews are living, in the rat hole"; the man admitted the remark but denied making a threat.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2024-09-27 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
-
-### `2024_10_MA0130100_242091207_INC`
+### [`2024_06_MA0130100_242049169_INC`](https://drive.google.com/file/d/1iZWYJjhXEsU-hjTZiqHvBC5aCQVh73Hm/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-10-26 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-06-15 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2024_11_MA0130100_242097922_INC`
+Someone threw a brick at a glass panel of the New England Holocaust Memorial, leaving two reddish streaks.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2024-11-18 | Boston | Intimidation | Anti-Jewish | 1 | Not Applicable |  |
-
-### `2024_12_MA0130100_242109695_INC`
+### [`2024_06_MA0130100_242054688_INC`](https://drive.google.com/file/d/1waOb1622H4VvjX8vqTpm8QEpLb_JCQcf/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-12-30 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-06-30 | Boston | Simple Assault | Anti-Jewish | 1 | Not Applicable | Received |
+
+A man reported that a group of six or seven men outside Ned Devine's at Faneuil Hall Marketplace insulted his friend for wearing a Jewish star, then punched and kicked them both, saying "you want to die" and calling him a "fucking Jew."
+
+### [`2024_07_MA0130100_242059028_INC`](https://drive.google.com/file/d/1NkKSzNunjuSYzYeYKvZN7mtMKP0HXrqD/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2024-07-17 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+A swastika was drawn on the fence of a Jewish resident's home on I Street in South Boston.
+
+### [`2024_07_MA0130100_242063014_INC`](https://drive.google.com/file/d/11quMFHl96t2SV5tR2kEiDVZlUzR9_J9J/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2024-07-27 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+Someone wrote "Zionists Fuck Off" and "I love Dead Zionists" on a traffic sign at Foster Street and Mount Vernon Street in Brighton.
+
+### [`2024_08_MA0130100_242069003_INC`](https://drive.google.com/file/d/1wEecLAxBt6aap-4NWRWv_X2jkWQTwpWd/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2024-08-14 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+The "Enter" sign on the Daughters of Israel Mikvah building in Brighton was ripped into pieces and left on the ground.
+
+### [`2024_08_MA0130100_242072146_INC`](https://drive.google.com/file/d/1lR6NBajp-SadzmGP9jSuVvvSoMD0eXbX/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2024-08-25 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+A glass panel at the New England Holocaust Memorial was covered in black-ink graffiti.
+
+### [`2024_09_MA0130100_242081972_INC`](https://drive.google.com/file/d/1n185IkTnM9Qu9_BMc1ci33ObvZf5ACgJ/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2024-09-25 | Boston | Simple Assault | Anti-Jewish | 1 | Not Applicable | Received |
+
+A student at Mesivta High School reported that a man in a car shouted "Free Palestine" at students playing basketball, then, after the two sides yelled at each other, got out, slapped him across the face and said he would be back to burn the place down.
+
+### [`2024_09_MA0130100_242082744_INC`](https://drive.google.com/file/d/11woWrq4vY2Ylm45vWO8PfXmN0NQVnlEv/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2024-09-27 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+The director of Daughters of Israel reported that a man threw construction equipment around outside the neighboring Congregation Kadimah-Toras Moshe in Brighton while looking at her and screaming about "Jews."
+
+### [`2024_10_MA0130100_242091207_INC`](https://drive.google.com/file/d/1IfGCTd47kFxqHokX95HGbQ66R7Fp8-cZ/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2024-10-26 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+Someone scratched "Fuck You Jew" into the glass panels of a home's front entrance on Commonwealth Avenue.
+
+### [`2024_11_MA0130100_242097922_INC`](https://drive.google.com/file/d/1RXBdTIwyxx0kwm8poNoGrUy7EQmkn4OY/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2024-11-18 | Boston | Intimidation | Anti-Jewish | 1 | Not Applicable | Received |
+
+A business owner on Tremont Street reported that four men who were yelling in his workplace threatened to fight him, called him "Jews," used racial slurs and said "we will fuck you up and will catch you later."
+
+### [`2024_12_MA0130100_242109695_INC`](https://drive.google.com/file/d/1fzWDHwMsxKijpaNEe3vwByLsEEFCOvvy/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2024-12-30 | Boston | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+A GoPuff delivery driver punched a menorah lamp off the lobby desk of The Beverly apartment building on Beverly Street after, according to the concierge, shouting "I'm Christian, fuck the Jews."
 
 ### `2024_01_MA0095700_240064_INC`
 
