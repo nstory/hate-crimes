@@ -16,11 +16,13 @@
 
 A swastika was drawn in pink marker on the hood of a car parked in the lower parking garage of a residential building on Watermill Place.
 
-### `2024_01_MA0030200_2400008844_INC`
+### [`2024_01_MA0030200_2400008844_INC`](https://drive.google.com/file/d/14SJsXHB6uF9QFTsT1eUoaylOe-McPRHF/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-01-25 | Attleboro | Intimidation | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-01-25 | Attleboro | Intimidation | Anti-Jewish | 1 | Not Applicable | Received |
+
+A caller left a voicemail at Agudas Achim Synagogue saying "its time to end Israel and all the Jews," "if you can bomb their fucking places of worship we can bomb yours," and "I think we should kill you all," and warning "don't be surprised if there's pig blood on your steps tomorrow."
 
 ### [`2024_06_MA0090500_24-404-OF_INC`](https://drive.google.com/file/d/1SEN4jL8UK9GKW5MwqZsliiZxi_Zqb1q4/view)
 
