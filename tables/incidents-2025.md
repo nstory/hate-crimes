@@ -2186,23 +2186,29 @@ A man reported that, after he returned a greeting outside Lobster Pot Express, a
 
 A bicyclist on Commercial Street reported that a driver called him a "fag," got out of her car and threw a bag from his bike basket at him, and a witness heard her yell "fuck off faggot."
 
-### `2025_05_MA0112000_25023467_INC`
+### [`2025_05_MA0112000_25023467_INC`](https://drive.google.com/file/d/1CVQlgJ3PMeZHkVyrN4j7Fm4iM5brhh38/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-05-02 | Quincy | Intimidation | Anti-Islamic (Muslim) | 1 | Not Applicable |  |
+| 2025-05-02 | Quincy | Intimidation | Anti-Islamic (Muslim) | 1 | Not Applicable | Received |
 
-### `2025_11_MA0112000_25061622_INC`
+A customer leaving the Neon Market on Washington Street reported that a man yelled "Fuck your Allah and get out of my country" and "Get the fuck out of my country, you Muslim nigga" at him and threatened to shoot him.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2025-11-06 | Quincy | Simple Assault | Anti-Black or African American | 2 | Not Applicable |  |
-
-### `2025_11_MA0112000_25062374_INC`
+### [`2025_11_MA0112000_25061622_INC`](https://drive.google.com/file/d/10oqshdfe-6GfiYTRruFsP0RFIgXv-4H0/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-11-10 | Quincy | Simple Assault | Anti-Gay (Male) | 1 | Not Applicable |  |
+| 2025-11-06 | Quincy | Simple Assault | Anti-Black or African American | 2 | Not Applicable | Received |
+
+A driver reported that, after an argument on Liberty Street, a man on an electric scooter hit his car with a leaf blower, and that the man and a woman repeatedly called him a "nigger" before the man punched him in the face near the Extra Space Storage loading dock.
+
+### [`2025_11_MA0112000_25062374_INC`](https://drive.google.com/file/d/1FH74dLEzFHw9ZuPY-tLncp34r4qgU5cH/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2025-11-10 | Quincy | Simple Assault | Anti-Gay (Male) | 1 | Not Applicable | Received |
+
+A man walking on Furnace Brook Parkway reported that an older man who had harassed him before yelled "You stay the fuck away from those kids you fucking faggot, or I'll kill you" and "I've hunted fags before," then shoved him when he tried to take a photo.
 
 ### [`2025_05_MA0112100_0664934_INC`](https://drive.google.com/file/d/17wHFdl_nX6Q4Vrrp9kkeNCa-3lxcHb22/view)
 
