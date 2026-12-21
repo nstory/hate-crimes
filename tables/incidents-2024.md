@@ -918,11 +918,13 @@ A black swastika was spray-painted on a residential garage door.
 | --- | --- | --- | --- | --- | --- | --- |
 | 2024-06-24 | Salem | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
 
-### `2024_08_MA0093700_24-147-OF_INC`
+### [`2024_08_MA0093700_24-147-OF_INC`](https://drive.google.com/file/d/14kaZ8LDkfMQBqP2kKcEE1eGdvzjH4Oxf/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-08-24 | Sherborn | Destruction/Damage/Vandalism of Property | Anti-Jewish; Anti-Gay (Male) | 1 | Not Applicable |  |
+| 2024-08-24 | Sherborn | Destruction/Damage/Vandalism of Property | Anti-Jewish; Anti-Gay (Male) | 1 | Not Applicable | Received |
+
+A swastika, the slur "F\*g" and an illegible word that appeared to be a racial slur were etched into three stones on the patio next to the playground at Pine Hill Elementary School.
 
 ### `2024_03_MA0093900_24015224_INC`
 
