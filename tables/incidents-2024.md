@@ -982,17 +982,21 @@ A swastika and the word "nigger" were written in white chalk on a stone water fo
 | --- | --- | --- | --- | --- | --- | --- |
 | 2024-06-11 | Swampscott | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Denied |
 
-### `2024_04_MA0040600_2024002068_INC`
+### [`2024_04_MA0040600_2024002068_INC`](https://drive.google.com/file/d/1baMCihUHxRs4rl-xSjV_qSDVMvTI2r8i/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-04-10 | Tisbury | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-04-10 | Tisbury | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2024_09_MA0040600_2024006475_INC`
+A large swastika was drawn in the sand of a bunker at Mink Meadows Golf Course, and two greens were damaged with holes and a divot.
+
+### [`2024_09_MA0040600_2024006475_INC`](https://drive.google.com/file/d/1BuVTpjM9TdV3V9EN187fcgv1qxYEkZ8T/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-09-01 | Tisbury | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-09-01 | Tisbury | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+Three homemade signs, two reading "All Life Is Sacred Free Palestine" and one with a Palestinian flag and the words "Jews for", were placed on the sidewalk in front of the Hebrew Center, and their paint or ink stained the sidewalk in the rain.
 
 ### `2024_04_MA0082200_24-131-OF_INC`
 
