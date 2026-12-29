@@ -906,17 +906,21 @@ Police were called to assist the school department at Revere High School; the re
 
 A black swastika was spray-painted on a residential garage door.
 
-### `2024_06_MA0052800_2400017703_INC`
+### [`2024_06_MA0052800_2400017703_INC`](https://drive.google.com/file/d/1GtZ3aDkE3Mxn_e6l02pf51KNUQOSJXSo/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-06-13 | Salem | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-06-13 | Salem | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2024_06_MA0052800_2400018921_INC`
+Someone spray-painted over the word "peace" and stenciled "genocide" in its place on a "We stand with Israel in her quest for peace" banner at Wesley United Methodist Church, where a banner had reportedly been vandalized a few times before.
+
+### [`2024_06_MA0052800_2400018921_INC`](https://drive.google.com/file/d/1YJHg7mGeV82KMq8JEkB1XD1CaQ2qTnDO/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-06-24 | Salem | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-06-24 | Salem | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+An Advinia Care employee reported that something, redacted in the report, had been etched into her desk at work.
 
 ### [`2024_08_MA0093700_24-147-OF_INC`](https://drive.google.com/file/d/14kaZ8LDkfMQBqP2kKcEE1eGdvzjH4Oxf/view)
 
