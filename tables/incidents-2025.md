@@ -1030,41 +1030,51 @@ Stickers showing Adolf Hitler with the words "HE WAS RIGHT" and a "MASS DEPORTAT
 
 A student reported that, at a homecoming tailgate in the Swenson Field parking lot at Bridgewater State University, a fraternity alumnus charged at him with clenched fists, repeatedly yelling "I'm going to fucking kill you nigger," until fraternity members held him back.
 
-### `2025_06_MA0110400_20250003840A_INC`
+### [`2025_06_MA0110400_20250003840A_INC`](https://drive.google.com/file/d/1lqQ51hu6hwnnOYMh3atYN_dQuowYVuPb/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-06-04 | Brookline | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2025-06-04 | Brookline | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
 
-### `2025_06_MA0110400_20250003474A_INC`
+A small swastika was scratched into the trunk of a resident's Tesla.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2025-06-15 | Brookline | Destruction/Damage/Vandalism of Property | Anti-Jewish | 2 | Not Applicable |  |
-
-### `2025_06_MA0110400_20250003501A_INC`
+### [`2025_06_MA0110400_20250003474A_INC`](https://drive.google.com/file/d/1GwrKtA0oA6K-TTaWqPhyi7E-uondR9q-/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-06-16 | Brookline | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2025-06-15 | Brookline | Destruction/Damage/Vandalism of Property | Anti-Jewish | 2 | Not Applicable | Received |
 
-### `2025_07_MA0110400_20250004016A_INC`
+A brick with "Free Palestine" painted on it was thrown through the front window of The Butcherie, a kosher grocery store.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2025-07-14 | Brookline | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
-
-### `2025_07_MA0110400_20250004041A_INC`
+### [`2025_06_MA0110400_20250003501A_INC`](https://drive.google.com/file/d/1npRAfR7VP7NJg9_WQap68e1gx8V5NLWh/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-07-15 | Brookline | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2025-06-16 | Brookline | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+A sticker reported as antisemitic, whose content the report does not describe, was stuck to a Bluebikes rack on Harvard Street.
+
+### [`2025_07_MA0110400_20250004016A_INC`](https://drive.google.com/file/d/14RQ1hNqhRyKaBCU1jssWCAMl7kHN-ZAV/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2025-07-14 | Brookline | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+Someone wrote "You are shame to Judaism + Jews everywhere. Hashem shames you murderers" in purple marker on the outdoor bulletin board at Temple Ohabei Shalom.
+
+### [`2025_07_MA0110400_20250004041A_INC`](https://drive.google.com/file/d/1uWPoE8xg53EhxUgXeyLJO5PHG58UEycC/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2025-07-15 | Brookline | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+Someone spray-painted "BOMB" over the word "Israel" on two "We Stand With Israel" signs on a resident's fence, where signs had been damaged before.
 
 ### `2025_12_MA0110400_20250006986A_INC`
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2025-12-11 | Brookline | Aggravated Assault | Anti-Black or African American | 1 | Not Applicable |  |
+| 2025-12-11 | Brookline | Aggravated Assault | Anti-Black or African American | 1 | Not Applicable | Denied |
 
 ### `2025_01_MA0091100_25000415_INC`
 
