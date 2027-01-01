@@ -2,11 +2,13 @@
 
 [Download as CSV](./incidents-2024.csv)
 
-### `2024_09_MA0080100_24-490-OF_INC`
+### [`2024_09_MA0080100_24-490-OF_INC`](https://drive.google.com/file/d/1Pu5qnwPz8ASQsnEjy-4ede2dkwDs06vq/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-09-20 | Amherst | Aggravated Assault | Anti-Jewish | 4 | Not Applicable |  |
+| 2024-09-20 | Amherst | Aggravated Assault | Anti-Jewish | 4 | Not Applicable | Received |
+
+A caller reported multiple fights outside a party.
 
 ### [`2024_04_MA0090200_24009199_INC`](https://drive.google.com/file/d/1fRdiL4afCVxs4_bHF5-36Rt4jX9rTJEw/view)
 
