@@ -494,23 +494,29 @@ A swastika was spray-painted in red on a coastal rock in the Bouve Beach Conserv
 
 A resident reported that two "We Support Israel" lawn signs were stolen from his front lawn one after another, the second after it had been found knocked over.
 
-### `2024_05_MA0051700_24-26-AR_INC`
+### [`2024_05_MA0051700_24-26-AR_INC`](https://drive.google.com/file/d/1kIBRXICQ7ZqxfSNPF2waF3fLZRzNb4Ce/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-05-31 | Marblehead | Aggravated Assault \| Destruction/Damage/Vandalism of Property | - \| Anti-Jewish | 2 | Not Applicable |  |
+| 2024-05-31 | Marblehead | Aggravated Assault \| Destruction/Damage/Vandalism of Property | - \| Anti-Jewish | 2 | Not Applicable | Received |
 
-### `2024_06_MA0051700_24-793-OF_INC`
+A Jewish resident's "I Stand With Israel" sign was taken from their yard, stomped on and spat on.
 
-| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2024-06-11 | Marblehead | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
-
-### `2024_06_MA0051700_24-796-OF_INC`
+### [`2024_06_MA0051700_24-793-OF_INC`](https://drive.google.com/file/d/1Sr2uxd7Lr7Oi_4Q01mPrZX8lpvCS_ps0/view)
 
 | Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2024-06-11 | Marblehead | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable |  |
+| 2024-06-11 | Marblehead | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+A sticker with the handwritten message "GENOCINE FREE PALESTINE" was placed on a "No Dogs Allowed" sign at the Jewish Community Center of the North Shore.
+
+### [`2024_06_MA0051700_24-796-OF_INC`](https://drive.google.com/file/d/1Q5dyh99DFNAXLtfKj4STgF6ZI-W2NVaF/view)
+
+| Date | Agency | Offenses | Biases | Offenders | Exceptional clearance | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2024-06-11 | Marblehead | Destruction/Damage/Vandalism of Property | Anti-Jewish | 1 | Not Applicable | Received |
+
+A sticker reading "GENOCIDE FREE PALESTINE" was placed on a "No Dogs" sign at the rear entrance to Epstein Hillel School.
 
 ### `2024_06_MA009IT00_24018061_INC`
 
